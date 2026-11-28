@@ -1,0 +1,26 @@
+{
+  "_note": "Speculative modeling only. 'cancers' seeds/permissiveness are carried over from the paper so preferred organs match; every rate below is a model parameter calibrated for a qualitative pattern, not a measurement.",
+  "months": 120,
+  "levy_weights": {"clear": 1, "detach": 7, "fail": 2, "colonize": 14, "exit": 4},
+  "cell_init": {"immune_evasion_lo": 0.3, "immune_evasion_span": 0.4},
+  "fit_mix": [0.55, 0.45],
+  "shed_rate": 2.0,
+  "circ_clear_p": 0.6,
+  "arrest_p": 0.5,
+  "seed_threshold": 0.15,
+  "dorm_clear_p": 0.01,
+  "exit_p": 0.005,
+  "col_threshold_pref": 0.30,
+  "col_threshold_other": 0.42,
+  "col_accept": 0.65,
+  "dormancy": {"initial_depth": 0.8, "restore_rate": 0.25, "exit_factor": 0.5, "fail_gain": 0.2, "high_cutoff": 0.5},
+  "salience": {"valuation_threshold": 0.65, "weights": [0.30, 0.25, 0.25, 0.20], "weights_tension": [0.50, 0.25, 0.10, 0.20], "tension_hi": 0.8},
+  "homeostasis": {"rest_load": 40, "rest_bump": 0.20},
+  "cancers": {
+    "Prostate":   {"seed": 17,  "organ_permissiveness": {"bone": 0.85, "lung": 0.25, "liver": 0.18, "lymph": 0.30}},
+    "ER+ Breast": {"seed": 42,  "organ_permissiveness": {"bone": 0.70, "lung": 0.40, "liver": 0.35, "brain": 0.20}},
+    "Lung":       {"seed": 99,  "organ_permissiveness": {"lung": 0.60, "bone": 0.45, "liver": 0.40, "brain": 0.50}},
+    "Melanoma":   {"seed": 123, "organ_permissiveness": {"lung": 0.55, "skin": 0.50, "liver": 0.40, "brain": 0.45}},
+    "Colorectal": {"seed": 77,  "organ_permissiveness": {"liver": 0.75, "lung": 0.40, "bone": 0.25, "peritoneum": 0.35}}
+  }
+}
