@@ -1,0 +1,13 @@
+# caches and local environments
+__pycache__/
+*.pyc
+*.pyo
+.cache/
+venv/
+.venv/
+.ipynb_checkpoints/
+.DS_Store
+.~lock.*
+
+# MetMap supplement zip and other source downloads exceed GitHub's 50 MB warning / 100 MB block.
+data/raw/
