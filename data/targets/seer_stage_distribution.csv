@@ -1,0 +1,6 @@
+seer_site,url,pct_localized,rs5_localized,pct_regional,rs5_regional,pct_distant,rs5_distant,pct_unknown,rs5_unknown,period
+Prostate,https://seer.cancer.gov/statfacts/html/prost.html,69,100.0,14,100.0,9,40.1,8,94.1,2016–2022
+Female breast (all subtypes),https://seer.cancer.gov/statfacts/html/breast.html,64,100.0,27,87.5,6,33.8,2,70.6,2016–2022
+Lung and bronchus (all histologies),https://seer.cancer.gov/statfacts/html/lungb.html,24,65.5,21,38.2,51,10.5,4,17.5,2016–2022
+Melanoma of the skin,https://seer.cancer.gov/statfacts/html/melan.html,77,100.0,10,76.0,5,34.0,9,95.4,2016–2022
+Colorectal,https://seer.cancer.gov/statfacts/html/colorect.html,34,91.3,37,75.2,23,16.9,6,49.7,2016–2022

@@ -1,0 +1,34 @@
+organ                                       all5   bone  ...  liver   lung
+group                                                    ...              
+All MetMap 500 lines                       0.405  0.142  ...  0.214  0.252
+Breast (all lines)                         0.264  0.090  ...  0.146  0.158
+Colorectal (all lines)                     0.489  0.228  ...  0.241  0.294
+Colorectal (non-MSI adenocarcinoma lines)  0.448  0.176  ...  0.167  0.243
+ER+ Breast (ERpos_HER2neg lines)           0.173  0.000  ...  0.051  0.092
+Lung (NSCLC adenocarcinoma lines)          0.421  0.092  ...  0.199  0.243
+Melanoma                                   0.696  0.307  ...  0.448  0.536
+Prostate                                   0.375  0.036  ...  0.196  0.214
+
+[8 rows x 6 columns]
+organ                                      all5  bone  ...  liver  lung
+group                                                  ...             
+All MetMap 500 lines                      -1.85 -3.44  ...  -3.43 -3.19
+Breast (all lines)                        -2.59 -3.88  ...  -3.74 -3.37
+Colorectal (all lines)                    -2.36 -3.08  ...  -3.41 -3.00
+Colorectal (non-MSI adenocarcinoma lines) -2.50 -3.46  ...  -3.68 -3.22
+ER+ Breast (ERpos_HER2neg lines)          -2.29 -4.07  ...  -3.97 -3.37
+Lung (NSCLC adenocarcinoma lines)         -1.64 -3.61  ...  -3.49 -3.11
+Melanoma                                  -0.34 -2.44  ...  -1.50 -1.42
+Prostate                                  -2.29 -3.27  ...  -2.68 -2.84
+
+[8 rows x 6 columns]
+group
+All MetMap 500 lines                         488
+Breast (all lines)                            23
+Colorectal (all lines)                        27
+Colorectal (non-MSI adenocarcinoma lines)     15
+ER+ Breast (ERpos_HER2neg lines)               7
+Lung (NSCLC adenocarcinoma lines)             48
+Melanoma                                      40
+Prostate                                       4
+Name: n_lines, dtype: int64

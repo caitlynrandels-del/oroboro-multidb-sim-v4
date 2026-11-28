@@ -1,0 +1,53 @@
+layer,metsdb_cancer,type,organ,n_metastatic_samples
+bulk,BRCA,ER+ Breast (all breast in metsDB),adrenal,4
+bulk,BRCA,ER+ Breast (all breast in metsDB),bone,31
+bulk,BRCA,ER+ Breast (all breast in metsDB),brain,42
+bulk,BRCA,ER+ Breast (all breast in metsDB),liver,79
+bulk,BRCA,ER+ Breast (all breast in metsDB),lung,43
+bulk,BRCA,ER+ Breast (all breast in metsDB),lymph node,43
+bulk,BRCA,ER+ Breast (all breast in metsDB),other,22
+bulk,BRCA,ER+ Breast (all breast in metsDB),peritoneum/omentum,2
+bulk,BRCA,ER+ Breast (all breast in metsDB),skin/subcutaneous,39
+bulk,CRCA,Colorectal,bone,1
+bulk,CRCA,Colorectal,liver,82
+bulk,CRCA,Colorectal,lung,2
+bulk,CRCA,Colorectal,lymph node,12
+bulk,CRCA,Colorectal,other,1
+bulk,CRCA,Colorectal,peritoneum/omentum,86
+bulk,LUCA,Lung (all lung in metsDB),adrenal,3
+bulk,LUCA,Lung (all lung in metsDB),brain,15
+bulk,LUCA,Lung (all lung in metsDB),liver,2
+bulk,LUCA,Lung (all lung in metsDB),lung,1
+bulk,LUCA,Lung (all lung in metsDB),lymph node,4
+bulk,LUCA,Lung (all lung in metsDB),other,1
+bulk,MEL,Melanoma,bone,1
+bulk,MEL,Melanoma,brain,1
+bulk,MEL,Melanoma,lung,1
+bulk,MEL,Melanoma,lymph node,9
+bulk,MEL,Melanoma,other,2
+bulk,MEL,Melanoma,peritoneum/omentum,2
+bulk,MEL,Melanoma,skin/subcutaneous,8
+bulk,PRCA,Prostate,adrenal,2
+bulk,PRCA,Prostate,bone,154
+bulk,PRCA,Prostate,brain,1
+bulk,PRCA,Prostate,liver,42
+bulk,PRCA,Prostate,lung,10
+bulk,PRCA,Prostate,lymph node,66
+bulk,PRCA,Prostate,other,4
+scRNA,BRCA,ER+ Breast (all breast in metsDB),bone,2
+scRNA,BRCA,ER+ Breast (all breast in metsDB),brain,6
+scRNA,BRCA,ER+ Breast (all breast in metsDB),lymph node,18
+scRNA,CRCA,Colorectal,brain,1
+scRNA,CRCA,Colorectal,liver,16
+scRNA,CRCA,Colorectal,peritoneum/omentum,5
+scRNA,LUCA,Lung (all lung in metsDB),adrenal,1
+scRNA,LUCA,Lung (all lung in metsDB),bone,1
+scRNA,LUCA,Lung (all lung in metsDB),brain,12
+scRNA,MEL,Melanoma,brain,17
+scRNA,MEL,Melanoma,liver,5
+scRNA,MEL,Melanoma,other,21
+scRNA,PRCA,Prostate,bone,9
+spatial,BRCA,ER+ Breast (all breast in metsDB),brain,1
+spatial,CRCA,Colorectal,liver,7
+spatial,LUCA,Lung (all lung in metsDB),brain,3
+spatial,MEL,Melanoma,brain,1

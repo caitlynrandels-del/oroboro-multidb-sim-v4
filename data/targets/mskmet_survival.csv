@@ -1,0 +1,6 @@
+type,n_os,km_median_os_months_all,km_median_os_months_mapped_met,km_median_os_months_no_mapped_met,n_no_mapped,age_first_mets_median
+Prostate,2166,72.08,64.07,,409,65.16
+ER+ Breast,1520,60.72,44.91,,372,54.52
+Lung,4041,40.31,31.57,,709,66.22
+Melanoma,862,,,,148,64.45
+Colorectal,3192,37.75,36.9,,259,55.33

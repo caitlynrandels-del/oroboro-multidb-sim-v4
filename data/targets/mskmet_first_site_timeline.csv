@@ -1,0 +1,26 @@
+type,organ,n_patients_with_timeline_site,share_first_site
+Prostate,bone,1317,0.6290179701341434
+Prostate,lung,1317,0.06131359149582384
+Prostate,liver,1317,0.034484940521386995
+Prostate,lymph,1317,0.2751834978486459
+Prostate,_gap_days_first_to_second_site_median,694,168.5
+ER+ Breast,bone,856,0.5957943925233643
+ER+ Breast,lung,856,0.1466121495327102
+ER+ Breast,liver,856,0.22819314641744548
+ER+ Breast,brain,856,0.029400311526479747
+ER+ Breast,_gap_days_first_to_second_site_median,602,112.0
+Lung,lung,2484,0.3672839506172846
+Lung,bone,2484,0.34903381642512127
+Lung,liver,2484,0.09098228663446063
+Lung,brain,2484,0.19269994632313445
+Lung,_gap_days_first_to_second_site_median,1480,22.0
+Melanoma,lung,559,0.3865533691115087
+Melanoma,skin,559,0.2768336314847943
+Melanoma,liver,559,0.1614490161001789
+Melanoma,brain,559,0.17516398330351818
+Melanoma,_gap_days_first_to_second_site_median,303,44.0
+Colorectal,liver,2401,0.6171039844509228
+Colorectal,lung,2401,0.16555601832569758
+Colorectal,bone,2401,0.020963487435790643
+Colorectal,peritoneum,2401,0.19637650978758844
+Colorectal,_gap_days_first_to_second_site_median,1610,131.5

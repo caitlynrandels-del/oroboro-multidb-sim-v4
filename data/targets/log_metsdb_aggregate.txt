@@ -1,0 +1,25 @@
+organ                              adrenal   bone  brain  liver  lung  lymph node  other  peritoneum/omentum  skin/subcutaneous
+type                                                                                                                           
+Colorectal                             0.0    1.0    0.0   82.0   2.0        12.0    1.0                86.0                0.0
+ER+ Breast (all breast in metsDB)      4.0   31.0   42.0   79.0  43.0        43.0   22.0                 2.0               39.0
+Lung (all lung in metsDB)              3.0    0.0   15.0    2.0   1.0         4.0    1.0                 0.0                0.0
+Melanoma                               0.0    1.0    1.0    0.0   1.0         9.0    2.0                 2.0                8.0
+Prostate                               2.0  154.0    1.0   42.0  10.0        66.0    4.0                 0.0                0.0
+layer    type                               organ             
+scRNA    Colorectal                         brain                  1
+                                            liver                 16
+                                            peritoneum/omentum     5
+         ER+ Breast (all breast in metsDB)  bone                   2
+                                            brain                  6
+                                            lymph node            18
+         Lung (all lung in metsDB)          adrenal                1
+                                            bone                   1
+                                            brain                 12
+         Melanoma                           brain                 17
+                                            liver                  5
+                                            other                 21
+         Prostate                           bone                   9
+spatial  Colorectal                         liver                  7
+         ER+ Breast (all breast in metsDB)  brain                  1
+         Lung (all lung in metsDB)          brain                  3
+         Melanoma                           brain                  1

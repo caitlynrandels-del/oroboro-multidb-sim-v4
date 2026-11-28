@@ -1,0 +1,67 @@
+params_calibrated.json True True 0
+[08_layer_ablation] batch 1: active 32, stopped 0/32, runs 64000, 157s
+[08_layer_ablation] batch 2: active 32, stopped 0/32, runs 96000, 234s
+[08_layer_ablation] batch 3: active 32, stopped 0/32, runs 128000, 311s
+[08_layer_ablation] batch 4: active 32, stopped 0/32, runs 160000, 511s
+[08_layer_ablation] batch 5: active 32, stopped 0/32, runs 192000, 588s
+[08_layer_ablation] batch 6: active 32, stopped 0/32, runs 224000, 740s
+[08_layer_ablation] batch 7: active 32, stopped 16/32, runs 256000, 819s
+[08_layer_ablation] batch 8: active 16, stopped 32/32, runs 272000, 869s
+[08_layer_ablation] 32 conditions, 272000 runs, 877s, recon_bad=0/480, observer_mismatch=0/480, stop rule: 32 precision / 0 cap (target hw 0.01, cap 2400/type)
+[01_single_lever] batch 1: active 145, stopped 0/145, runs 362500, 1221s
+[01_single_lever] 145 conditions, 362500 runs, 1232s, recon_bad=0/2175, observer_mismatch=0/2175
+[03_timing] batch 1: active 90, stopped 0/90, runs 180000, 497s
+[03_timing] batch 2: active 90, stopped 0/90, runs 270000, 861s
+[03_timing] batch 3: active 90, stopped 0/90, runs 360000, 1049s
+[03_timing] batch 4: active 90, stopped 9/90, runs 450000, 1664s
+[03_timing] batch 5: active 81, stopped 21/90, runs 531000, 1839s
+[03_timing] batch 6: active 69, stopped 33/90, runs 600000, 1989s
+[03_timing] batch 7: active 57, stopped 61/90, runs 657000, 2125s
+[03_timing] batch 8: active 29, stopped 90/90, runs 686000, 2201s
+[03_timing] 90 conditions, 686000 runs, 2219s, recon_bad=0/1350, observer_mismatch=0/1350, stop rule: 90 precision / 0 cap (target hw 0.01, cap 2400/type)
+[09_vt_profile] batch 1: active 34, stopped 0/34, runs 68000, 145s
+[09_vt_profile] 34 conditions, 68000 runs, 146s, recon_bad=0/510, observer_mismatch=0/510
+[07_saturation] batch 1: active 36, stopped 0/36, runs 72000, 687s
+[07_saturation] batch 2: active 36, stopped 0/36, runs 108000, 819s
+[07_saturation] batch 3: active 36, stopped 0/36, runs 144000, 949s
+[07_saturation] batch 4: active 36, stopped 0/36, runs 180000, 1079s
+[07_saturation] batch 5: active 36, stopped 0/36, runs 216000, 1209s
+[07_saturation] batch 6: active 36, stopped 0/36, runs 252000, 1336s
+[07_saturation] batch 7: active 36, stopped 1/36, runs 288000, 1463s
+[07_saturation] batch 8: active 35, stopped 9/36, runs 323000, 1585s
+[07_saturation] batch 9: active 27, stopped 36/36, runs 350000, 2093s
+[07_saturation] 36 conditions, 350000 runs, 2104s, recon_bad=0/540, observer_mismatch=0/540, stop rule: 36 precision / 0 cap (target hw 0.01, cap 2400/type)
+[04_pairs] batch 1: active 236, stopped 11/236, runs 472000, 1230s
+[04_pairs] batch 2: active 225, stopped 15/236, runs 697000, 1592s
+[04_pairs] batch 3: active 221, stopped 20/236, runs 918000, 2117s
+[04_pairs] batch 4: active 216, stopped 37/236, runs 1134000, 2358s
+[04_pairs] batch 5: active 199, stopped 62/236, runs 1333000, 2580s
+[04_pairs] batch 6: active 174, stopped 81/236, runs 1507000, 2777s
+[04_pairs] batch 7: active 155, stopped 152/236, runs 1662000, 2959s
+[04_pairs] batch 8: active 84, stopped 229/236, runs 1746000, 3061s
+[04_pairs] batch 9: active 7, stopped 236/236, runs 1753000, 3070s
+[04_pairs] 236 conditions, 1753000 runs, 3111s, recon_bad=0/3540, observer_mismatch=0/3540, stop rule: 236 precision / 0 cap (target hw 0.01, cap 2400/type)
+[00_baseline] batch 1: active 5, stopped 0/5, runs 10000, 12s
+[00_baseline] batch 2: active 5, stopped 0/5, runs 15000, 18s
+[00_baseline] batch 3: active 5, stopped 0/5, runs 20000, 24s
+[00_baseline] batch 4: active 5, stopped 0/5, runs 25000, 30s
+[00_baseline] batch 5: active 5, stopped 0/5, runs 30000, 35s
+[00_baseline] batch 6: active 5, stopped 1/5, runs 35000, 41s
+[00_baseline] batch 7: active 4, stopped 3/5, runs 39000, 46s
+[00_baseline] batch 8: active 2, stopped 5/5, runs 41000, 48s
+[00_baseline] 5 conditions, 41000 runs, 49s, recon_bad=0/75, observer_mismatch=0/75, stop rule: 5 precision / 0 cap (target hw 0.01, cap 6000/type)
+[05_sensitivity] batch 1: active 192, stopped 0/192, runs 288000, 235s
+[05_sensitivity] 192 conditions, 288000 runs, 242s, recon_bad=0/2880, observer_mismatch=0/2880
+done 15
+  pset      cancer  runs  consistent  same_with_observers  drift_before_replay  conservation_ok  levy_ok  runs_with_census_delta  mean_census_delta_absorbed  runs_levy_saturated
+0  OFF  Colorectal   100         100                  100                   17              100      100                      29                       12.66                    0
+1  OFF  ER+ Breast   100         100                  100                    9              100      100                      20                        9.34                    0
+2  OFF        Lung   100         100                  100                   11              100      100                      16                        8.30                    0
+3  OFF    Melanoma   100         100                  100                   10              100      100                      20                        7.96                    0
+4  OFF    Prostate   100         100                  100                   10              100      100                      21                       13.22                    0
+5   ON  Colorectal   100         100                  100                   20              100      100                      28                        9.17                    0
+6   ON  ER+ Breast   100         100                  100                   11              100      100                      19                        6.09                    0
+7   ON        Lung   100         100                  100                   10              100      100                      15                        3.52                    0
+8   ON    Melanoma   100         100                  100                   13              100      100                      20                        5.90                    0
+9   ON    Prostate   100         100                  100                   12              100      100                      21                        8.87                    0
+SWEEPS_DONE

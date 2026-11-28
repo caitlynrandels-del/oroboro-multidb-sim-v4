@@ -1,0 +1,93 @@
+{
+"organ_share_involvement": {
+"Prostate": {
+"bone": 0.4726141078838174,
+"lung": 0.10248962655601658,
+"liver": 0.11286307053941907,
+"lymph": 0.31203319502074683
+},
+"ER+ Breast": {
+"bone": 0.39587628865979385,
+"lung": 0.18041237113402062,
+"liver": 0.30670103092783507,
+"brain": 0.11701030927835049
+},
+"Lung": {
+"lung": 0.3234836702954899,
+"bone": 0.3092923794712286,
+"liver": 0.14521772939346808,
+"brain": 0.22200622083981336
+},
+"Melanoma": {
+"lung": 0.35019083969465653,
+"skin": 0.21660305343511452,
+"liver": 0.2146946564885496,
+"brain": 0.2185114503816794
+},
+"Colorectal": {
+"liver": 0.39097594911548406,
+"lung": 0.27469687934804216,
+"bone": 0.09660107334525937,
+"peritoneum": 0.23772609819121446
+}
+},
+"organ_share_first_site": {
+"Prostate": {
+"bone": 0.6290179701341434,
+"lung": 0.0613135914958238,
+"liver": 0.0344849405213869,
+"lymph": 0.2751834978486459
+},
+"ER+ Breast": {
+"bone": 0.5957943925233643,
+"lung": 0.1466121495327102,
+"liver": 0.2281931464174454,
+"brain": 0.0294003115264797
+},
+"Lung": {
+"lung": 0.3672839506172846,
+"bone": 0.3490338164251212,
+"liver": 0.0909822866344606,
+"brain": 0.1926999463231344
+},
+"Melanoma": {
+"lung": 0.3865533691115087,
+"skin": 0.2768336314847943,
+"liver": 0.1614490161001789,
+"brain": 0.1751639833035181
+},
+"Colorectal": {
+"liver": 0.6171039844509228,
+"lung": 0.1655560183256975,
+"bone": 0.0209634874357906,
+"peritoneum": 0.1963765097875884
+}
+},
+"multi_organ": {
+"Prostate": {
+"frac_ge2_among_any_model_organ": 0.5282317979197622,
+"frac_ge2_among_mapped": 0.4035187287173666,
+"mean_model_organs_among_ge1": 1.7904903417533429
+},
+"ER+ Breast": {
+"frac_ge2_among_any_model_organ": 0.7028571428571427,
+"frac_ge2_among_mapped": 0.5343179843614249,
+"mean_model_organs_among_ge1": 2.2171428571428566
+},
+"Lung": {
+"frac_ge2_among_any_model_organ": 0.5968871595330738,
+"frac_ge2_among_mapped": 0.4580471782621678,
+"mean_model_organs_among_ge1": 2.0015564202334626
+},
+"Melanoma": {
+"frac_ge2_among_any_model_organ": 0.5418118466898953,
+"frac_ge2_among_mapped": 0.4343575418994413,
+"mean_model_organs_among_ge1": 1.8257839721254352
+},
+"Colorectal": {
+"frac_ge2_among_any_model_organ": 0.6695473251028806,
+"frac_ge2_among_mapped": 0.5537780803267529,
+"mean_model_organs_among_ge1": 2.0703703703703704
+}
+}
+}
