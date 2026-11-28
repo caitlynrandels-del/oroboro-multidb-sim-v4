@@ -1,0 +1,392 @@
+{
+ "_note": "multidb calibrated parameters (see CALIBRATION.md, params_provenance.csv).",
+ "months": 120,
+ "levy_weights": {
+  "clear": 1,
+  "detach": 7,
+  "fail": 2,
+  "colonize": 14,
+  "exit": 4
+ },
+ "cell_init": {
+  "immune_evasion_lo": 0.3,
+  "immune_evasion_span": 0.4
+ },
+ "fit_mix": [
+  0.55,
+  0.45
+ ],
+ "shed_rate": 0.026990603456233733,
+ "circ_clear_p": 0.011066634775580755,
+ "arrest_p": 1.0,
+ "seed_threshold": 0.0,
+ "dorm_clear_p": 0.003,
+ "exit_p": 0.005,
+ "col_threshold_pref": 0.3,
+ "col_threshold_other": 0.42,
+ "col_accept": 0.65,
+ "dormancy": {
+  "initial_depth": 0.8,
+  "restore_rate": 0.25,
+  "exit_factor": 0.5,
+  "fail_gain": 0.2,
+  "high_cutoff": 0.5
+ },
+ "salience": {
+  "valuation_threshold": 0.6433103726083487,
+  "weights": [
+   0.3,
+   0.25,
+   0.25,
+   0.2
+  ],
+  "weights_tension": [
+   0.5,
+   0.25,
+   0.1,
+   0.2
+  ],
+  "tension_hi": 0.8
+ },
+ "homeostasis": {
+  "rest_load": 40,
+  "rest_bump": 0.2
+ },
+ "cancers": {
+  "Prostate": {
+   "seed": 17,
+   "organ_permissiveness": {
+    "bone": 0.95,
+    "lung": 0.6841115008519048,
+    "liver": 0.676135297610454,
+    "lymph": 0.8896629194910978
+   },
+   "overrides": {
+    "exit_p": 0.01163640862729664
+   }
+  },
+  "ER+ Breast": {
+   "seed": 42,
+   "organ_permissiveness": {
+    "bone": 0.95,
+    "lung": 0.7931994155050165,
+    "liver": 0.9037435578576921,
+    "brain": 0.7192596377219114
+   },
+   "overrides": {
+    "exit_p": 0.0891251472291204
+   }
+  },
+  "Lung": {
+   "seed": 99,
+   "organ_permissiveness": {
+    "lung": 0.95,
+    "bone": 0.9313725490196078,
+    "liver": 0.8058543347206688,
+    "brain": 0.8615174771257874
+   },
+   "overrides": {
+    "exit_p": 2.266915751957363
+   }
+  },
+  "Melanoma": {
+   "seed": 123,
+   "organ_permissiveness": {
+    "lung": 0.95,
+    "skin": 0.8636355789368004,
+    "liver": 0.8674568459867958,
+    "brain": 0.8747134405819524
+   },
+   "overrides": {
+    "exit_p": 0.20346552012652175
+   }
+  },
+  "Colorectal": {
+   "seed": 77,
+   "organ_permissiveness": {
+    "liver": 0.95,
+    "lung": 0.9022087050028774,
+    "bone": 0.6599250084759527,
+    "peritoneum": 0.871209158589716
+   },
+   "overrides": {
+    "exit_p": 0.7289683750664762
+   }
+  }
+ },
+ "frailty_k": 0.16806999999999994,
+ "_calibration": {
+  "best_iter": 5,
+  "loss": 4.80253016551377,
+  "loss_terms": {
+   "circ_loss": 0.2999447947591827,
+   "ever_dorm": 0.7628325604599622,
+   "p_dtc[ER+ Breast]": -2.28,
+   "inc[Prostate]": 2.3200000000000003,
+   "tvd[Prostate]": 0.5293619393783444,
+   "ge2[Prostate]": -6.751686318107472,
+   "inc[ER+ Breast]": 0.07431693989071068,
+   "tvd[ER+ Breast]": 0.16446306281590065,
+   "ge2[ER+ Breast]": -4.330936859750417,
+   "inc[Lung]": -0.41967213114754026,
+   "tvd[Lung]": 1.0860742511641608,
+   "ge2[Lung]": -0.2797121025785754,
+   "tvd[Melanoma]": 0.4088610845027302,
+   "ge2[Melanoma]": 0.057380087478688946,
+   "inc[Colorectal]": 0.29454545454545467,
+   "tvd[Colorectal]": 0.38782136193933403,
+   "ge2[Colorectal]": -1.9732490710395334
+  },
+  "scenario": "sens_dormclr_lo",
+  "options": {
+   "organ": "involvement",
+   "fit_vt": true,
+   "fit_k": true,
+   "fit_shed": true,
+   "split": false,
+   "fixed": {
+    "dorm_clear_p": 0.003
+   },
+   "rounds": 6,
+   "n_iter": 2500,
+   "n_final": 5000,
+   "dtc_month": 120,
+   "inc_bound": null,
+   "start": null,
+   "sponge": null,
+   "fit_sponge": false,
+   "vt_gain": 1.0,
+   "vt_step_max": 0.03,
+   "k_floor": 0.05
+  },
+  "final_eval_runs_per_type": 5000,
+  "fit": {
+   "Prostate": {
+    "runs": 5000,
+    "shed_mean": 3.38,
+    "circ_loss": 0.1852662721893491,
+    "ever_dorm": 0.38242603550295856,
+    "sp_absorbed_per_run": 0.0,
+    "p_sp_alive120": 0.0,
+    "p_dtc": 0.2538,
+    "p_dorm120": 0.2538,
+    "p_ov60": 0.0166,
+    "p_ov120": 0.0556,
+    "lesions": 387,
+    "share": {
+     "bone": 0.4702842377260982,
+     "lung": 0.09819121447028424,
+     "liver": 0.09302325581395349,
+     "lymph": 0.3385012919896641
+    },
+    "first_share": {
+     "bone": 0.44964028776978415,
+     "lung": 0.11510791366906475,
+     "liver": 0.1079136690647482,
+     "lymph": 0.3273381294964029
+    },
+    "overt_per_shed": 0.02289940828402367,
+    "n_met_runs": 278,
+    "frac_ge2": 0.1906474820143885,
+    "mean_organs": 1.2122302158273381,
+    "n_organs_dist": {
+     "1": 0.8093525179856115,
+     "2": 0.16906474820143885,
+     "3": 0.02158273381294964,
+     "4": 0.0
+    },
+    "lesions_per_met_run": 1.3920863309352518,
+    "OR": {
+     "bone|lung": 0.2711853517507228,
+     "bone|liver": 0.3457767448616457,
+     "bone|lymph": 0.12922784717656513,
+     "lung|liver": 0.07755868544600938,
+     "lung|lymph": 0.5023923444976076,
+     "liver|lymph": 0.17259211376858435
+    }
+   },
+   "ER+ Breast": {
+    "runs": 5000,
+    "shed_mean": 3.1544,
+    "circ_loss": 0.1876109561247781,
+    "ever_dorm": 0.38606391072787216,
+    "sp_absorbed_per_run": 0.0,
+    "p_sp_alive120": 0.0,
+    "p_dtc": 0.2376,
+    "p_dorm120": 0.2376,
+    "p_ov60": 0.067,
+    "p_ov120": 0.1534,
+    "lesions": 1954,
+    "share": {
+     "bone": 0.3925281473899693,
+     "lung": 0.17553735926305014,
+     "liver": 0.3091095189355169,
+     "brain": 0.12282497441146366
+    },
+    "first_share": {
+     "bone": 0.3533246414602347,
+     "lung": 0.18383311603650587,
+     "liver": 0.34159061277705344,
+     "brain": 0.121251629726206
+    },
+    "overt_per_shed": 0.12389043875221913,
+    "n_met_runs": 767,
+    "frac_ge2": 0.4863102998696219,
+    "mean_organs": 1.7444589308996088,
+    "n_organs_dist": {
+     "1": 0.5136897001303781,
+     "2": 0.2803129074315515,
+     "3": 0.15384615384615385,
+     "4": 0.05215123859191656
+    },
+    "lesions_per_met_run": 2.547588005215124,
+    "OR": {
+     "bone|lung": 0.8700205955862412,
+     "bone|liver": 0.5118005540166205,
+     "bone|brain": 1.1268579838116262,
+     "lung|liver": 0.8898906690305796,
+     "lung|brain": 1.0776071963407057,
+     "liver|brain": 0.9739830828553611
+    }
+   },
+   "Lung": {
+    "runs": 5000,
+    "shed_mean": 3.2266,
+    "circ_loss": 0.18595425525320772,
+    "ever_dorm": 0.3778590466745181,
+    "sp_absorbed_per_run": 0.0,
+    "p_sp_alive120": 0.0,
+    "p_dtc": 0.1646,
+    "p_dorm120": 0.1646,
+    "p_ov60": 0.1582,
+    "p_ov120": 0.2316,
+    "lesions": 4499,
+    "share": {
+     "lung": 0.36496999333185154,
+     "bone": 0.265614581018004,
+     "liver": 0.15803511891531452,
+     "brain": 0.21138030673482996
+    },
+    "first_share": {
+     "lung": 0.34628670120898103,
+     "bone": 0.2651122625215889,
+     "liver": 0.16839378238341968,
+     "brain": 0.22020725388601037
+    },
+    "overt_per_shed": 0.2788693981280605,
+    "n_met_runs": 1158,
+    "frac_ge2": 0.582901554404145,
+    "mean_organs": 2.0500863557858375,
+    "n_organs_dist": {
+     "1": 0.4170984455958549,
+     "2": 0.2651122625215889,
+     "3": 0.16839378238341968,
+     "4": 0.14939550949913644
+    },
+    "lesions_per_met_run": 3.885146804835924,
+    "OR": {
+     "lung|bone": 0.9761549925484352,
+     "lung|liver": 1.3493417074645497,
+     "lung|brain": 1.2359489459710182,
+     "bone|liver": 1.533009232940623,
+     "bone|brain": 1.4661674528734117,
+     "liver|brain": 1.5940583070733496
+    }
+   },
+   "Melanoma": {
+    "runs": 5000,
+    "shed_mean": 3.2572,
+    "circ_loss": 0.19317204961316467,
+    "ever_dorm": 0.38419501412255924,
+    "sp_absorbed_per_run": 0.0,
+    "p_sp_alive120": 0.0,
+    "p_dtc": 0.224,
+    "p_dorm120": 0.224,
+    "p_ov60": 0.1018,
+    "p_ov120": 0.188,
+    "lesions": 3092,
+    "share": {
+     "lung": 0.370633893919793,
+     "skin": 0.2147477360931436,
+     "liver": 0.20310478654592498,
+     "brain": 0.2115135834411384
+    },
+    "first_share": {
+     "lung": 0.3617021276595745,
+     "skin": 0.21808510638297873,
+     "liver": 0.23404255319148937,
+     "brain": 0.18617021276595744
+    },
+    "overt_per_shed": 0.18985631831020508,
+    "n_met_runs": 940,
+    "frac_ge2": 0.5446808510638298,
+    "mean_organs": 1.9585106382978723,
+    "n_organs_dist": {
+     "1": 0.4553191489361702,
+     "2": 0.25,
+     "3": 0.17553191489361702,
+     "4": 0.11914893617021277
+    },
+    "lesions_per_met_run": 3.2893617021276595,
+    "OR": {
+     "lung|skin": 0.9488278949228414,
+     "lung|liver": 0.9970338058887677,
+     "lung|brain": 1.173493419775816,
+     "skin|liver": 1.2525365233412045,
+     "skin|brain": 1.3457054803698245,
+     "liver|brain": 1.5413246802824967
+    }
+   },
+   "Colorectal": {
+    "runs": 5000,
+    "shed_mean": 3.2846,
+    "circ_loss": 0.17317177129635267,
+    "ever_dorm": 0.388905802837484,
+    "sp_absorbed_per_run": 0.0,
+    "p_sp_alive120": 0.0,
+    "p_dtc": 0.2018,
+    "p_dorm120": 0.2018,
+    "p_ov60": 0.1322,
+    "p_ov120": 0.2102,
+    "lesions": 4038,
+    "share": {
+     "liver": 0.4044081228330857,
+     "lung": 0.27191679049034173,
+     "bone": 0.07999009410599306,
+     "peritoneum": 0.2436849925705795
+    },
+    "first_share": {
+     "liver": 0.37107516650808753,
+     "lung": 0.26450999048525214,
+     "bone": 0.0818268315889629,
+     "peritoneum": 0.2825880114176974
+    },
+    "overt_per_shed": 0.2458746879376484,
+    "n_met_runs": 1051,
+    "frac_ge2": 0.570884871550904,
+    "mean_organs": 1.9923882017126546,
+    "n_organs_dist": {
+     "1": 0.4291151284490961,
+     "2": 0.26165556612749763,
+     "3": 0.19695528068506185,
+     "4": 0.11227402473834443
+    },
+    "lesions_per_met_run": 3.8420551855375833,
+    "OR": {
+     "liver|lung": 1.370601272610281,
+     "liver|bone": 1.4443017257453024,
+     "liver|peritoneum": 0.984527559530275,
+     "lung|bone": 1.737387193518196,
+     "lung|peritoneum": 1.302039102039102,
+     "bone|peritoneum": 1.3832569529889382
+    }
+   }
+  },
+  "pooled": {
+   "circ_loss": 0.18499889589518365,
+   "ever_dorm": 0.38388497681379885,
+   "multi_model": 0.4750850117805778,
+   "multi_target": 0.607867054420551
+  }
+ }
+}

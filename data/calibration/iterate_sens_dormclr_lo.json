@@ -1,0 +1,118 @@
+{
+ "_note": "multidb calibrated parameters (see CALIBRATION.md, params_provenance.csv).",
+ "months": 120,
+ "levy_weights": {
+  "clear": 1,
+  "detach": 7,
+  "fail": 2,
+  "colonize": 14,
+  "exit": 4
+ },
+ "cell_init": {
+  "immune_evasion_lo": 0.3,
+  "immune_evasion_span": 0.4
+ },
+ "fit_mix": [
+  0.55,
+  0.45
+ ],
+ "shed_rate": 0.03505618873159402,
+ "circ_clear_p": 0.010766683418707242,
+ "arrest_p": 1.0,
+ "seed_threshold": 0.0,
+ "dorm_clear_p": 0.003,
+ "exit_p": 0.005,
+ "col_threshold_pref": 0.3,
+ "col_threshold_other": 0.42,
+ "col_accept": 0.65,
+ "dormancy": {
+  "initial_depth": 0.8,
+  "restore_rate": 0.25,
+  "exit_factor": 0.5,
+  "fail_gain": 0.2,
+  "high_cutoff": 0.5
+ },
+ "salience": {
+  "valuation_threshold": 0.6576697867823589,
+  "weights": [
+   0.3,
+   0.25,
+   0.25,
+   0.2
+  ],
+  "weights_tension": [
+   0.5,
+   0.25,
+   0.1,
+   0.2
+  ],
+  "tension_hi": 0.8
+ },
+ "homeostasis": {
+  "rest_load": 40,
+  "rest_bump": 0.2
+ },
+ "cancers": {
+  "Prostate": {
+   "seed": 17,
+   "organ_permissiveness": {
+    "bone": 0.95,
+    "lung": 0.6846050587896508,
+    "liver": 0.6823553750778018,
+    "lymph": 0.8988481120312052
+   },
+   "overrides": {
+    "exit_p": 0.009502157889093123
+   }
+  },
+  "ER+ Breast": {
+   "seed": 42,
+   "organ_permissiveness": {
+    "bone": 0.95,
+    "lung": 0.7980629136364659,
+    "liver": 0.9028790154016461,
+    "brain": 0.7187796036713268
+   },
+   "overrides": {
+    "exit_p": 0.08449206970881035
+   }
+  },
+  "Lung": {
+   "seed": 99,
+   "organ_permissiveness": {
+    "lung": 0.95,
+    "bone": 0.9313725490196078,
+    "liver": 0.7989981705132202,
+    "brain": 0.8692886862053866
+   },
+   "overrides": {
+    "exit_p": 2.4018338080177526
+   }
+  },
+  "Melanoma": {
+   "seed": 123,
+   "organ_permissiveness": {
+    "lung": 0.95,
+    "skin": 0.8648468550913392,
+    "liver": 0.8709805235695867,
+    "brain": 0.8775251053980333
+   },
+   "overrides": {
+    "exit_p": 0.1874300556576582
+   }
+  },
+  "Colorectal": {
+   "seed": 77,
+   "organ_permissiveness": {
+    "liver": 0.95,
+    "lung": 0.9027321007381007,
+    "bone": 0.6697793442148376,
+    "peritoneum": 0.8738804983809466
+   },
+   "overrides": {
+    "exit_p": 0.6399938370216001
+   }
+  }
+ },
+ "frailty_k": 0.11764899999999995
+}

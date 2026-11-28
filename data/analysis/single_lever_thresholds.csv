@@ -1,0 +1,133 @@
+lever,pset,cancer,first_value_p_elim_ge_0_9,max_p_elim,min_p_overt
+circ_clear_mult,OFF,ALL,,0.7864,0.1108
+circ_clear_mult,OFF,Colorectal,,0.772,0.144
+circ_clear_mult,OFF,ER+ Breast,,0.776,0.088
+circ_clear_mult,OFF,Lung,,0.778,0.186
+circ_clear_mult,OFF,Melanoma,,0.806,0.112
+circ_clear_mult,OFF,Prostate,,0.8,0.024
+circ_clear_mult,ON,ALL,,0.764,0.0824
+circ_clear_mult,ON,Colorectal,,0.756,0.106
+circ_clear_mult,ON,ER+ Breast,,0.744,0.058
+circ_clear_mult,ON,Lung,,0.762,0.166
+circ_clear_mult,ON,Melanoma,,0.778,0.072
+circ_clear_mult,ON,Prostate,,0.78,0.01
+colonization_barrier,OFF,ALL,,0.7496,0.0
+colonization_barrier,OFF,Colorectal,,0.744,0.0
+colonization_barrier,OFF,ER+ Breast,,0.742,0.0
+colonization_barrier,OFF,Lung,,0.746,0.0
+colonization_barrier,OFF,Melanoma,,0.754,0.0
+colonization_barrier,OFF,Prostate,,0.762,0.0
+colonization_barrier,ON,ALL,,0.6728,0.0
+colonization_barrier,ON,Colorectal,,0.666,0.0
+colonization_barrier,ON,ER+ Breast,,0.666,0.0
+colonization_barrier,ON,Lung,,0.666,0.0
+colonization_barrier,ON,Melanoma,,0.674,0.0
+colonization_barrier,ON,Prostate,,0.692,0.0
+dorm_clear_mult,OFF,ALL,100.0,0.9736,0.022
+dorm_clear_mult,OFF,Colorectal,100.0,0.968,0.026
+dorm_clear_mult,OFF,ER+ Breast,100.0,0.994,0.002
+dorm_clear_mult,OFF,Lung,100.0,0.924,0.074
+dorm_clear_mult,OFF,Melanoma,100.0,0.988,0.008
+dorm_clear_mult,OFF,Prostate,100.0,0.994,0.0
+dorm_clear_mult,ON,ALL,,0.7316,0.0152
+dorm_clear_mult,ON,Colorectal,,0.724,0.018
+dorm_clear_mult,ON,ER+ Breast,,0.718,0.004
+dorm_clear_mult,ON,Lung,,0.716,0.05
+dorm_clear_mult,ON,Melanoma,,0.75,0.004
+dorm_clear_mult,ON,Prostate,,0.75,0.0
+dorm_maintenance,OFF,ALL,,0.7496,0.0
+dorm_maintenance,OFF,Colorectal,,0.744,0.0
+dorm_maintenance,OFF,ER+ Breast,,0.742,0.0
+dorm_maintenance,OFF,Lung,,0.746,0.0
+dorm_maintenance,OFF,Melanoma,,0.754,0.0
+dorm_maintenance,OFF,Prostate,,0.762,0.0
+dorm_maintenance,ON,ALL,,0.6752,0.0
+dorm_maintenance,ON,Colorectal,,0.668,0.0
+dorm_maintenance,ON,ER+ Breast,,0.668,0.0
+dorm_maintenance,ON,Lung,,0.674,0.0
+dorm_maintenance,ON,Melanoma,,0.674,0.0
+dorm_maintenance,ON,Prostate,,0.692,0.0
+organ_perm_scale,OFF,ALL,,0.8624,0.0
+organ_perm_scale,OFF,Colorectal,,0.856,0.0
+organ_perm_scale,OFF,ER+ Breast,,0.862,0.0
+organ_perm_scale,OFF,Lung,,0.86,0.0
+organ_perm_scale,OFF,Melanoma,,0.88,0.0
+organ_perm_scale,OFF,Prostate,,0.854,0.0
+organ_perm_scale,ON,ALL,,0.7228,0.0
+organ_perm_scale,ON,Colorectal,,0.708,0.0
+organ_perm_scale,ON,ER+ Breast,,0.7,0.0
+organ_perm_scale,ON,Lung,,0.728,0.0
+organ_perm_scale,ON,Melanoma,,0.734,0.0
+organ_perm_scale,ON,Prostate,,0.744,0.0
+pref_perm_scale,OFF,ALL,,0.7496,0.1584
+pref_perm_scale,OFF,Colorectal,,0.742,0.204
+pref_perm_scale,OFF,ER+ Breast,,0.74,0.148
+pref_perm_scale,OFF,Lung,,0.74,0.224
+pref_perm_scale,OFF,Melanoma,,0.762,0.162
+pref_perm_scale,OFF,Prostate,,0.776,0.048
+pref_perm_scale,ON,ALL,,0.6872,0.1256
+pref_perm_scale,ON,Colorectal,,0.676,0.164
+pref_perm_scale,ON,ER+ Breast,,0.68,0.106
+pref_perm_scale,ON,Lung,,0.68,0.196
+pref_perm_scale,ON,Melanoma,,0.688,0.124
+pref_perm_scale,ON,Prostate,,0.712,0.03
+shed_mult,OFF,ALL,0.0,1.0,0.0
+shed_mult,OFF,Colorectal,0.0,1.0,0.0
+shed_mult,OFF,ER+ Breast,0.0,1.0,0.0
+shed_mult,OFF,Lung,0.0,1.0,0.0
+shed_mult,OFF,Melanoma,0.0,1.0,0.0
+shed_mult,OFF,Prostate,0.0,1.0,0.0
+shed_mult,ON,ALL,0.0,1.0,0.0
+shed_mult,ON,Colorectal,0.0,1.0,0.0
+shed_mult,ON,ER+ Breast,0.0,1.0,0.0
+shed_mult,ON,Lung,0.0,1.0,0.0
+shed_mult,ON,Melanoma,0.0,1.0,0.0
+shed_mult,ON,Prostate,0.0,1.0,0.0
+sp_capacity,ON,ALL,,0.672,0.1348
+sp_capacity,ON,Colorectal,,0.668,0.174
+sp_capacity,ON,ER+ Breast,,0.664,0.114
+sp_capacity,ON,Lung,,0.66,0.216
+sp_capacity,ON,Melanoma,,0.676,0.13
+sp_capacity,ON,Prostate,,0.694,0.03
+sp_circ_gate,ON,ALL,,0.74,0.1052
+sp_circ_gate,ON,Colorectal,,0.734,0.138
+sp_circ_gate,ON,ER+ Breast,,0.732,0.084
+sp_circ_gate,ON,Lung,,0.726,0.178
+sp_circ_gate,ON,Melanoma,,0.746,0.096
+sp_circ_gate,ON,Prostate,,0.762,0.028
+sp_deform,ON,ALL,,0.6708,0.1348
+sp_deform,ON,Colorectal,,0.666,0.174
+sp_deform,ON,ER+ Breast,,0.662,0.114
+sp_deform,ON,Lung,,0.66,0.22
+sp_deform,ON,Melanoma,,0.674,0.134
+sp_deform,ON,Prostate,,0.692,0.032
+sp_dorm_gate,ON,ALL,,0.6716,0.0424
+sp_dorm_gate,ON,Colorectal,,0.666,0.07
+sp_dorm_gate,ON,ER+ Breast,,0.666,0.01
+sp_dorm_gate,ON,Lung,,0.664,0.11
+sp_dorm_gate,ON,Melanoma,,0.674,0.022
+sp_dorm_gate,ON,Prostate,,0.692,0.0
+sp_kill,ON,ALL,,0.7752,0.0932
+sp_kill,ON,Colorectal,,0.772,0.118
+sp_kill,ON,ER+ Breast,,0.764,0.09
+sp_kill,ON,Lung,,0.788,0.146
+sp_kill,ON,Melanoma,,0.774,0.086
+sp_kill,ON,Prostate,,0.778,0.026
+sp_permeability,ON,ALL,,0.72,0.1
+sp_permeability,ON,Colorectal,,0.714,0.136
+sp_permeability,ON,ER+ Breast,,0.71,0.09
+sp_permeability,ON,Lung,,0.708,0.16
+sp_permeability,ON,Melanoma,,0.726,0.09
+sp_permeability,ON,Prostate,,0.742,0.022
+valuation_threshold,OFF,ALL,0.948,1.0,0.0
+valuation_threshold,OFF,Colorectal,0.948,1.0,0.0
+valuation_threshold,OFF,ER+ Breast,0.948,1.0,0.0
+valuation_threshold,OFF,Lung,0.948,1.0,0.0
+valuation_threshold,OFF,Melanoma,0.948,1.0,0.0
+valuation_threshold,OFF,Prostate,0.948,1.0,0.0
+valuation_threshold,ON,ALL,,0.7612,0.0004
+valuation_threshold,ON,Colorectal,,0.742,0.0
+valuation_threshold,ON,ER+ Breast,,0.748,0.0
+valuation_threshold,ON,Lung,,0.758,0.002
+valuation_threshold,ON,Melanoma,,0.76,0.0
+valuation_threshold,ON,Prostate,,0.798,0.0

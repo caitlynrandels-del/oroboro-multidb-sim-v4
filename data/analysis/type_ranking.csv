@@ -1,0 +1,10 @@
+model,ranking,spearman_vs_seer_distant,spearman_vs_tcga_nte
+hand-set (prevention-sim),Prostate > Colorectal > ER+ Breast > Lung > Melanoma,0.3,-0.7
+prior calibrated (datagrounded),Lung > Colorectal > Melanoma > ER+ Breast > Prostate,0.6,0.6
+v3 multidb [OFF],Lung > Colorectal > Melanoma > ER+ Breast > Prostate,0.6,0.6
+v3 multidb [ON],Lung > Colorectal > Melanoma > ER+ Breast > Prostate,0.6,0.6
+v4 multidb [OFF],Lung > Colorectal > Melanoma > ER+ Breast > Prostate,0.6,0.6
+v4 multidb [ON],Lung > Colorectal > Melanoma > ER+ Breast > Prostate,0.6,0.6
+v4 multidb [SDEF],Lung > Colorectal > Melanoma > ER+ Breast > Prostate,0.6,0.6
+v4 multidb [FIT],Lung > Colorectal > Melanoma > ER+ Breast > Prostate,0.6,0.6
+v4 multidb [FILTER],Lung > Colorectal > ER+ Breast > Melanoma > Prostate,0.7,0.19999999999999998

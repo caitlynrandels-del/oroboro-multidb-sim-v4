@@ -1,0 +1,128 @@
+{
+ "_note": "multidb calibrated parameters (see CALIBRATION.md, params_provenance.csv).",
+ "months": 120,
+ "levy_weights": {
+  "clear": 1,
+  "detach": 7,
+  "fail": 2,
+  "colonize": 14,
+  "exit": 4
+ },
+ "cell_init": {
+  "immune_evasion_lo": 0.3,
+  "immune_evasion_span": 0.4
+ },
+ "fit_mix": [
+  0.55,
+  0.45
+ ],
+ "shed_rate": 0.24394426990446713,
+ "circ_clear_p": 0.007941023323708106,
+ "arrest_p": 1.0,
+ "seed_threshold": 0.0,
+ "dorm_clear_p": 0.01,
+ "exit_p": 0.005,
+ "col_threshold_pref": 0.3,
+ "col_threshold_other": 0.42,
+ "col_accept": 0.65,
+ "dormancy": {
+  "initial_depth": 0.8,
+  "restore_rate": 0.25,
+  "exit_factor": 0.5,
+  "fail_gain": 0.2,
+  "high_cutoff": 0.5
+ },
+ "salience": {
+  "valuation_threshold": 0.6482489039017174,
+  "weights": [
+   0.3,
+   0.25,
+   0.25,
+   0.2
+  ],
+  "weights_tension": [
+   0.5,
+   0.25,
+   0.1,
+   0.2
+  ],
+  "tension_hi": 0.8
+ },
+ "homeostasis": {
+  "rest_load": 40,
+  "rest_bump": 0.2
+ },
+ "cancers": {
+  "Prostate": {
+   "seed": 17,
+   "organ_permissiveness": {
+    "bone": 0.95,
+    "lung": 0.7063566555216019,
+    "liver": 0.7376614559314806,
+    "lymph": 0.9086553631504408
+   },
+   "overrides": {
+    "exit_p": 0.00854459163238925
+   }
+  },
+  "ER+ Breast": {
+   "seed": 42,
+   "organ_permissiveness": {
+    "bone": 0.95,
+    "lung": 0.8151352014178552,
+    "liver": 0.9146185814319758,
+    "brain": 0.734316147970778
+   },
+   "overrides": {
+    "exit_p": 0.07972845836977065
+   }
+  },
+  "Lung": {
+   "seed": 99,
+   "organ_permissiveness": {
+    "lung": 0.95,
+    "bone": 0.9313725490196078,
+    "liver": 0.7919248940755871,
+    "brain": 0.8881916156937145
+   },
+   "overrides": {
+    "exit_p": 2.3261623436727317
+   }
+  },
+  "Melanoma": {
+   "seed": 123,
+   "organ_permissiveness": {
+    "lung": 0.95,
+    "skin": 0.8808373883707181,
+    "liver": 0.8820194938301494,
+    "brain": 0.8776464384443334
+   },
+   "overrides": {
+    "exit_p": 0.13036171877347844
+   }
+  },
+  "Colorectal": {
+   "seed": 77,
+   "organ_permissiveness": {
+    "liver": 0.95,
+    "lung": 0.9092160660454981,
+    "bone": 0.7023446390858277,
+    "peritoneum": 0.877248671256494
+   },
+   "overrides": {
+    "exit_p": 0.18224499588394588
+   }
+  }
+ },
+ "frailty_k": 0.07320610204724466,
+ "sponge": {
+  "enabled": true,
+  "circ_gate": 0.95,
+  "dorm_gate": 0.5,
+  "capacity": 40.0,
+  "hardcap_mult": 3.0,
+  "deform": 0.5,
+  "permeability": 0.05,
+  "kill": 0.0
+ }
+}

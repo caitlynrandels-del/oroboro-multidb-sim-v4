@@ -1,0 +1,27 @@
+finding,comparison,estimate_v4,lo_v4,hi_v4,file,note,estimate_v3,lo_v3,hi_v3
+ever-dormant fraction vs sponge circulation gate (non-monotonic?),gate 0.1 minus gate 0.0,0.0122645211930926,0.0062564560815245,0.0186199017100841,data/sweep/raw_01_single_lever.csv.gz,,0.0122645211930926,0.0060423887841648,0.0184398998748435
+ever-dormant fraction vs sponge circulation gate (non-monotonic?),gate 0.1 minus gate 0.9,0.0486656200941915,0.0412915824336988,0.0570502523037607,data/sweep/raw_01_single_lever.csv.gz,,0.0486656200941915,0.0407284271019151,0.0570567854647822
+ever-dormant by circulation gate,0.0:0.3844;0.01:0.3888;0.03:0.3931;0.1:0.3967;0.3:0.3889;0.6:0.3653;0.9:0.3480,,,,data/sweep/raw_01_single_lever.csv.gz,,,,
+"lever efficacy on P(eliminated), sponge OFF vs ON",dorm_clear_mult=100 [OFF],0.9736,0.9665516773160352,0.9791950504322376,data/analysis/dose_response_single_levers.csv,,0.9736,0.9665516773160352,0.9791950504322376
+"lever efficacy on P(eliminated), sponge OFF vs ON",dorm_clear_mult=100 [ON],0.7316,0.713883780042881,0.7486055403678031,data/analysis/dose_response_single_levers.csv,,0.7316,0.713883780042881,0.7486055403678031
+"lever efficacy on P(eliminated), sponge OFF vs ON",dorm_clear_mult=20 [OFF],0.8796,0.8662572729720325,0.8917778998599869,data/analysis/dose_response_single_levers.csv,,0.8796,0.8662572729720325,0.8917778998599869
+"lever efficacy on P(eliminated), sponge OFF vs ON",dorm_clear_mult=20 [ON],0.7216,0.7037003088618162,0.738819697196075,data/analysis/dose_response_single_levers.csv,,0.7216,0.7037003088618162,0.738819697196075
+"lever efficacy on P(eliminated), sponge OFF vs ON",dorm_maintenance=1 [OFF],0.7496,0.7322426150169377,0.7661914712287737,data/analysis/dose_response_single_levers.csv,,0.7496,0.7322426150169377,0.7661914712287737
+"lever efficacy on P(eliminated), sponge OFF vs ON",dorm_maintenance=1 [ON],0.6752,0.6565859494291046,0.6932764380318275,data/analysis/dose_response_single_levers.csv,,0.6752,0.6565859494291046,0.6932764380318275
+"lever efficacy on P(eliminated), sponge OFF vs ON",valuation_threshold=0.948 [OFF],1.0,0.998465717639646,0.9999999999999998,data/analysis/dose_response_single_levers.csv,,1.0,0.998465717639646,0.9999999999999998
+"lever efficacy on P(eliminated), sponge OFF vs ON",valuation_threshold=0.948 [ON],0.7612,0.7440943328412858,0.7775041580536654,data/analysis/dose_response_single_levers.csv,,0.7612,0.7440943328412858,0.7775041580536654
+"lever efficacy on P(eliminated), sponge OFF vs ON",organ_perm_scale=0.1 [OFF],0.8624,0.8483392849836069,0.8753486671616088,data/analysis/dose_response_single_levers.csv,,0.8624,0.8483392849836069,0.8753486671616088
+"lever efficacy on P(eliminated), sponge OFF vs ON",organ_perm_scale=0.1 [ON],0.7228,0.7049217451381358,0.7399945786420905,data/analysis/dose_response_single_levers.csv,,0.7228,0.7049217451381358,0.7399945786420905
+"lever efficacy on P(eliminated), sponge OFF vs ON",shed_mult=0.02 [OFF],0.9888,0.9838603007991388,0.9922397847653794,data/analysis/dose_response_single_levers.csv,,0.9888,0.9838603007991388,0.9922397847653794
+"lever efficacy on P(eliminated), sponge OFF vs ON",shed_mult=0.02 [ON],0.9724,0.9652174371332624,0.9781329728926752,data/analysis/dose_response_single_levers.csv,,0.9724,0.9652174371332624,0.9781329728926752
+onset dependence: P(elim) start month 1 minus month 108,colonization_barrier=0.3 [OFF],0.0056249999999999,,,data/analysis/timing_table.csv,m1 0.741 (0.732-0.751); m108 0.736 (0.726-0.745),0.004,,
+onset dependence: P(elim) start month 1 minus month 108,colonization_barrier=0.3 [ON],0.0005555555555555,,,data/analysis/timing_table.csv,m1 0.668 (0.658-0.678); m108 0.667 (0.658-0.677),0.0006666666666667,,
+onset dependence: P(elim) start month 1 minus month 108,dorm_clear_mult=20 [OFF],0.0711714285714286,,,data/analysis/timing_table.csv,m1 0.872 (0.862-0.881); m108 0.800 (0.791-0.810),0.0766666666666666,,
+onset dependence: P(elim) start month 1 minus month 108,dorm_clear_mult=20 [ON],0.0166666666666666,,,data/analysis/timing_table.csv,m1 0.715 (0.705-0.725); m108 0.698 (0.689-0.708),0.0193333333333333,,
+onset dependence: P(elim) start month 1 minus month 108,organ_perm_scale=0.4 [OFF],0.0674999999999999,,,data/analysis/timing_table.csv,m1 0.813 (0.803-0.823); m108 0.746 (0.736-0.755),0.0626666666666666,,
+onset dependence: P(elim) start month 1 minus month 108,organ_perm_scale=0.4 [ON],0.0183333333333333,,,data/analysis/timing_table.csv,m1 0.696 (0.687-0.706); m108 0.678 (0.668-0.688),0.02,,
+onset dependence: P(elim) start month 1 minus month 108,shed_mult=0.25 [OFF],0.1246999999999999,,,data/analysis/timing_table.csv,m1 0.871 (0.862-0.880); m108 0.747 (0.737-0.756),0.1293333333333334,,
+onset dependence: P(elim) start month 1 minus month 108,shed_mult=0.25 [ON],0.1306111111111111,,,data/analysis/timing_table.csv,m1 0.808 (0.798-0.818); m108 0.678 (0.668-0.687),0.1326666666666666,,
+onset dependence: P(elim) start month 1 minus month 108,sp_kill=0.05 [ON],0.036361111111111,,,data/analysis/timing_table.csv,m1 0.726 (0.716-0.736); m108 0.690 (0.680-0.699),0.0353333333333333,,
+onset dependence: P(elim) start month 1 minus month 108,valuation_threshold+0.1 [OFF],0.09875,,,data/analysis/timing_table.csv,m1 0.847 (0.837-0.855); m108 0.748 (0.738-0.757),0.0926666666666666,,
+onset dependence: P(elim) start month 1 minus month 108,valuation_threshold+0.1 [ON],0.0178888888888888,,,data/analysis/timing_table.csv,m1 0.695 (0.685-0.704); m108 0.677 (0.667-0.687),0.0213333333333333,,

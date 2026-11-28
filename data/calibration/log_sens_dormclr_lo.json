@@ -1,0 +1,485 @@
+[
+ {
+  "iter": 0,
+  "circ_clear_p": 0.012126600649514792,
+  "vt": 0.65,
+  "seed_threshold": 0.0,
+  "shed_rate": 0.021210727201804842,
+  "frailty_k": 1.0,
+  "circ_loss": 0.1884,
+  "ever_dorm": 0.3095,
+  "p_dtc_breast": 0.3168,
+  "multi_model": 0.2383,
+  "multi_target": 0.6079,
+  "sp_circ_gate": null,
+  "sp_abs_per_run": 0.0,
+  "exit_p[Prostate]": 0.02714049533755853,
+  "inc[Prostate]": 0.0632,
+  "tvd[Prostate]": 0.0428,
+  "ge2[Prostate]": 0.0759,
+  "exit_p[ER+ Breast]": 0.1426107677546515,
+  "inc[ER+ Breast]": 0.1852,
+  "tvd[ER+ Breast]": 0.0199,
+  "ge2[ER+ Breast]": 0.2181,
+  "exit_p[Lung]": 2.163879741039741,
+  "inc[Lung]": 0.174,
+  "tvd[Lung]": 0.0593,
+  "ge2[Lung]": 0.3063,
+  "exit_p[Melanoma]": 0.3014096450785794,
+  "inc[Melanoma]": 0.2272,
+  "tvd[Melanoma]": 0.0166,
+  "ge2[Melanoma]": 0.287,
+  "exit_p[Colorectal]": 0.9854290792370812,
+  "inc[Colorectal]": 0.124,
+  "tvd[Colorectal]": 0.0181,
+  "ge2[Colorectal]": 0.304,
+  "perms": {
+   "Prostate": {
+    "bone": 0.95,
+    "lung": 0.712,
+    "liver": 0.6853,
+    "lymph": 0.8865
+   },
+   "ER+ Breast": {
+    "bone": 0.95,
+    "lung": 0.7809,
+    "liver": 0.9136,
+    "brain": 0.7004
+   },
+   "Lung": {
+    "lung": 0.95,
+    "bone": 0.9314,
+    "liver": 0.7552,
+    "brain": 0.8601
+   },
+   "Melanoma": {
+    "lung": 0.95,
+    "skin": 0.8551,
+    "liver": 0.8314,
+    "brain": 0.8699
+   },
+   "Colorectal": {
+    "liver": 0.95,
+    "lung": 0.8992,
+    "bone": 0.6805,
+    "peritoneum": 0.8656
+   }
+  },
+  "loss": 18.2693,
+  "best_iter": null
+ },
+ {
+  "iter": 1,
+  "circ_clear_p": 0.011638268515018686,
+  "vt": 0.62,
+  "seed_threshold": 0.0,
+  "shed_rate": 0.020509211473662976,
+  "frailty_k": 0.7,
+  "circ_loss": 0.1699,
+  "ever_dorm": 0.3927,
+  "p_dtc_breast": 0.3468,
+  "multi_model": 0.2964,
+  "multi_target": 0.6079,
+  "sp_circ_gate": null,
+  "sp_abs_per_run": 0.0,
+  "exit_p[Prostate]": 0.019415621204509344,
+  "inc[Prostate]": 0.0656,
+  "tvd[Prostate]": 0.0461,
+  "ge2[Prostate]": 0.0976,
+  "exit_p[ER+ Breast]": 0.11580968549248448,
+  "inc[ER+ Breast]": 0.2044,
+  "tvd[ER+ Breast]": 0.0183,
+  "ge2[ER+ Breast]": 0.2857,
+  "exit_p[Lung]": 2.0482477585724554,
+  "inc[Lung]": 0.192,
+  "tvd[Lung]": 0.0517,
+  "ge2[Lung]": 0.3717,
+  "exit_p[Melanoma]": 0.2554315099399395,
+  "inc[Melanoma]": 0.2544,
+  "tvd[Melanoma]": 0.0164,
+  "ge2[Melanoma]": 0.3569,
+  "exit_p[Colorectal]": 0.9243133415992378,
+  "inc[Colorectal]": 0.1484,
+  "tvd[Colorectal]": 0.0085,
+  "ge2[Colorectal]": 0.3702,
+  "perms": {
+   "Prostate": {
+    "bone": 0.95,
+    "lung": 0.6284,
+    "liver": 0.6844,
+    "lymph": 0.9034
+   },
+   "ER+ Breast": {
+    "bone": 0.95,
+    "lung": 0.7774,
+    "liver": 0.896,
+    "brain": 0.7165
+   },
+   "Lung": {
+    "lung": 0.95,
+    "bone": 0.9314,
+    "liver": 0.7999,
+    "brain": 0.8335
+   },
+   "Melanoma": {
+    "lung": 0.95,
+    "skin": 0.852,
+    "liver": 0.8489,
+    "brain": 0.8757
+   },
+   "Colorectal": {
+    "liver": 0.95,
+    "lung": 0.9035,
+    "bone": 0.6515,
+    "peritoneum": 0.8586
+   }
+  },
+  "loss": 14.2713,
+  "best_iter": null
+ },
+ {
+  "iter": 2,
+  "circ_clear_p": 0.012131899972337743,
+  "vt": 0.6390400375635504,
+  "seed_threshold": 0.0,
+  "shed_rate": 0.018139680442102374,
+  "frailty_k": 0.48999999999999994,
+  "circ_loss": 0.1882,
+  "ever_dorm": 0.3437,
+  "p_dtc_breast": 0.28,
+  "multi_model": 0.2609,
+  "multi_target": 0.6079,
+  "sp_circ_gate": null,
+  "sp_abs_per_run": 0.0,
+  "exit_p[Prostate]": 0.013415935580276076,
+  "inc[Prostate]": 0.04,
+  "tvd[Prostate]": 0.0289,
+  "ge2[Prostate]": 0.04,
+  "exit_p[ER+ Breast]": 0.08517054536402409,
+  "inc[ER+ Breast]": 0.1364,
+  "tvd[ER+ Breast]": 0.0273,
+  "ge2[ER+ Breast]": 0.2405,
+  "exit_p[Lung]": 1.7574952413943132,
+  "inc[Lung]": 0.1436,
+  "tvd[Lung]": 0.0522,
+  "ge2[Lung]": 0.3534,
+  "exit_p[Melanoma]": 0.1955713106676026,
+  "inc[Melanoma]": 0.1904,
+  "tvd[Melanoma]": 0.0065,
+  "ge2[Melanoma]": 0.3004,
+  "exit_p[Colorectal]": 0.7284773196472618,
+  "inc[Colorectal]": 0.1044,
+  "tvd[Colorectal]": 0.0149,
+  "ge2[Colorectal]": 0.3704,
+  "perms": {
+   "Prostate": {
+    "bone": 0.95,
+    "lung": 0.6713,
+    "liver": 0.6565,
+    "lymph": 0.9099
+   },
+   "ER+ Breast": {
+    "bone": 0.95,
+    "lung": 0.7758,
+    "liver": 0.9156,
+    "brain": 0.6929
+   },
+   "Lung": {
+    "lung": 0.95,
+    "bone": 0.9314,
+    "liver": 0.7718,
+    "brain": 0.8426
+   },
+   "Melanoma": {
+    "lung": 0.95,
+    "skin": 0.8623,
+    "liver": 0.8616,
+    "brain": 0.8749
+   },
+   "Colorectal": {
+    "liver": 0.95,
+    "lung": 0.8939,
+    "bone": 0.651,
+    "peritoneum": 0.8616
+   }
+  },
+  "loss": 15.852,
+  "best_iter": null
+ },
+ {
+  "iter": 3,
+  "circ_clear_p": 0.011655596933954427,
+  "vt": 0.6286448172171352,
+  "seed_threshold": 0.0,
+  "shed_rate": 0.019746989862251513,
+  "frailty_k": 0.3429999999999999,
+  "circ_loss": 0.1802,
+  "ever_dorm": 0.3829,
+  "p_dtc_breast": 0.2728,
+  "multi_model": 0.341,
+  "multi_target": 0.6079,
+  "sp_circ_gate": null,
+  "sp_abs_per_run": 0.0,
+  "exit_p[Prostate]": 0.014644837215930287,
+  "inc[Prostate]": 0.054,
+  "tvd[Prostate]": 0.0319,
+  "ge2[Prostate]": 0.0963,
+  "exit_p[ER+ Breast]": 0.09342452643227894,
+  "inc[ER+ Breast]": 0.1608,
+  "tvd[ER+ Breast]": 0.0123,
+  "ge2[ER+ Breast]": 0.3408,
+  "exit_p[Lung]": 2.0089015882368866,
+  "inc[Lung]": 0.1568,
+  "tvd[Lung]": 0.0385,
+  "ge2[Lung]": 0.4307,
+  "exit_p[Melanoma]": 0.21692021860126937,
+  "inc[Melanoma]": 0.2128,
+  "tvd[Melanoma]": 0.0243,
+  "ge2[Melanoma]": 0.3985,
+  "exit_p[Colorectal]": 0.8055565213612126,
+  "inc[Colorectal]": 0.1228,
+  "tvd[Colorectal]": 0.0149,
+  "ge2[Colorectal]": 0.4385,
+  "perms": {
+   "Prostate": {
+    "bone": 0.95,
+    "lung": 0.6483,
+    "liver": 0.6632,
+    "lymph": 0.9062
+   },
+   "ER+ Breast": {
+    "bone": 0.95,
+    "lung": 0.7877,
+    "liver": 0.9123,
+    "brain": 0.7053
+   },
+   "Lung": {
+    "lung": 0.95,
+    "bone": 0.9314,
+    "liver": 0.7937,
+    "brain": 0.8544
+   },
+   "Melanoma": {
+    "lung": 0.95,
+    "skin": 0.8714,
+    "liver": 0.8575,
+    "brain": 0.8744
+   },
+   "Colorectal": {
+    "liver": 0.95,
+    "lung": 0.8959,
+    "bone": 0.6508,
+    "peritoneum": 0.869
+   }
+  },
+  "loss": 10.3035,
+  "best_iter": null
+ },
+ {
+  "iter": 4,
+  "circ_clear_p": 0.011594933527692907,
+  "vt": 0.6418011606888205,
+  "seed_threshold": 0.0,
+  "shed_rate": 0.022032237904726117,
+  "frailty_k": 0.24009999999999992,
+  "circ_loss": 0.1897,
+  "ever_dorm": 0.3635,
+  "p_dtc_breast": 0.2468,
+  "multi_model": 0.3925,
+  "multi_target": 0.6079,
+  "sp_circ_gate": null,
+  "sp_abs_per_run": 0.0,
+  "exit_p[Prostate]": 0.012122710820527792,
+  "inc[Prostate]": 0.046,
+  "tvd[Prostate]": 0.0305,
+  "ge2[Prostate]": 0.0957,
+  "exit_p[ER+ Breast]": 0.08726837027013808,
+  "inc[ER+ Breast]": 0.1468,
+  "tvd[ER+ Breast]": 0.0178,
+  "ge2[ER+ Breast]": 0.376,
+  "exit_p[Lung]": 2.1071590007741343,
+  "inc[Lung]": 0.1528,
+  "tvd[Lung]": 0.0602,
+  "ge2[Lung]": 0.4949,
+  "exit_p[Melanoma]": 0.2030610409444269,
+  "inc[Melanoma]": 0.1948,
+  "tvd[Melanoma]": 0.0128,
+  "ge2[Melanoma]": 0.4682,
+  "exit_p[Colorectal]": 0.7626978356437706,
+  "inc[Colorectal]": 0.1216,
+  "tvd[Colorectal]": 0.0126,
+  "ge2[Colorectal]": 0.5277,
+  "perms": {
+   "Prostate": {
+    "bone": 0.95,
+    "lung": 0.6469,
+    "liver": 0.6804,
+    "lymph": 0.8914
+   },
+   "ER+ Breast": {
+    "bone": 0.95,
+    "lung": 0.7889,
+    "liver": 0.9082,
+    "brain": 0.7167
+   },
+   "Lung": {
+    "lung": 0.95,
+    "bone": 0.9314,
+    "liver": 0.7872,
+    "brain": 0.8584
+   },
+   "Melanoma": {
+    "lung": 0.95,
+    "skin": 0.8589,
+    "liver": 0.8677,
+    "brain": 0.8705
+   },
+   "Colorectal": {
+    "liver": 0.95,
+    "lung": 0.8971,
+    "bone": 0.6554,
+    "peritoneum": 0.8748
+   }
+  },
+  "loss": 8.1761,
+  "best_iter": null
+ },
+ {
+  "iter": 5,
+  "circ_clear_p": 0.011066634775580755,
+  "vt": 0.6433103726083487,
+  "seed_threshold": 0.0,
+  "shed_rate": 0.026990603456233733,
+  "frailty_k": 0.16806999999999994,
+  "circ_loss": 0.1853,
+  "ever_dorm": 0.3849,
+  "p_dtc_breast": 0.2316,
+  "multi_model": 0.4735,
+  "multi_target": 0.6079,
+  "sp_circ_gate": null,
+  "sp_abs_per_run": 0.0,
+  "exit_p[Prostate]": 0.01163640862729664,
+  "inc[Prostate]": 0.0548,
+  "tvd[Prostate]": 0.0496,
+  "ge2[Prostate]": 0.1533,
+  "exit_p[ER+ Breast]": 0.0891251472291204,
+  "inc[ER+ Breast]": 0.1584,
+  "tvd[ER+ Breast]": 0.0209,
+  "ge2[ER+ Breast]": 0.4773,
+  "exit_p[Lung]": 2.266915751957363,
+  "inc[Lung]": 0.1552,
+  "tvd[Lung]": 0.0543,
+  "ge2[Lung]": 0.5975,
+  "exit_p[Melanoma]": 0.20346552012652175,
+  "inc[Melanoma]": 0.196,
+  "tvd[Melanoma]": 0.0212,
+  "ge2[Melanoma]": 0.5551,
+  "exit_p[Colorectal]": 0.7289683750664762,
+  "inc[Colorectal]": 0.1328,
+  "tvd[Colorectal]": 0.0252,
+  "ge2[Colorectal]": 0.5845,
+  "perms": {
+   "Prostate": {
+    "bone": 0.95,
+    "lung": 0.6841,
+    "liver": 0.6761,
+    "lymph": 0.8897
+   },
+   "ER+ Breast": {
+    "bone": 0.95,
+    "lung": 0.7932,
+    "liver": 0.9037,
+    "brain": 0.7193
+   },
+   "Lung": {
+    "lung": 0.95,
+    "bone": 0.9314,
+    "liver": 0.8059,
+    "brain": 0.8615
+   },
+   "Melanoma": {
+    "lung": 0.95,
+    "skin": 0.8636,
+    "liver": 0.8675,
+    "brain": 0.8747
+   },
+   "Colorectal": {
+    "liver": 0.95,
+    "lung": 0.9022,
+    "bone": 0.6599,
+    "peritoneum": 0.8712
+   }
+  },
+  "loss": 5.5522,
+  "best_iter": null
+ },
+ {
+  "iter": 6,
+  "circ_clear_p": 0.011066634775580755,
+  "vt": 0.6433103726083487,
+  "seed_threshold": 0.0,
+  "shed_rate": 0.026990603456233733,
+  "frailty_k": 0.16806999999999994,
+  "circ_loss": 0.185,
+  "ever_dorm": 0.3839,
+  "p_dtc_breast": 0.2376,
+  "multi_model": 0.4751,
+  "multi_target": 0.6079,
+  "sp_circ_gate": null,
+  "sp_abs_per_run": 0.0,
+  "exit_p[Prostate]": 0.01163640862729664,
+  "inc[Prostate]": 0.0556,
+  "tvd[Prostate]": 0.0265,
+  "ge2[Prostate]": 0.1906,
+  "exit_p[ER+ Breast]": 0.0891251472291204,
+  "inc[ER+ Breast]": 0.1534,
+  "tvd[ER+ Breast]": 0.0082,
+  "ge2[ER+ Breast]": 0.4863,
+  "exit_p[Lung]": 2.266915751957363,
+  "inc[Lung]": 0.1582,
+  "tvd[Lung]": 0.0543,
+  "ge2[Lung]": 0.5829,
+  "exit_p[Melanoma]": 0.20346552012652175,
+  "inc[Melanoma]": 0.188,
+  "tvd[Melanoma]": 0.0204,
+  "ge2[Melanoma]": 0.5447,
+  "exit_p[Colorectal]": 0.7289683750664762,
+  "inc[Colorectal]": 0.1322,
+  "tvd[Colorectal]": 0.0194,
+  "ge2[Colorectal]": 0.5709,
+  "perms": {
+   "Prostate": {
+    "bone": 0.95,
+    "lung": 0.6841,
+    "liver": 0.6761,
+    "lymph": 0.8897
+   },
+   "ER+ Breast": {
+    "bone": 0.95,
+    "lung": 0.7932,
+    "liver": 0.9037,
+    "brain": 0.7193
+   },
+   "Lung": {
+    "lung": 0.95,
+    "bone": 0.9314,
+    "liver": 0.8059,
+    "brain": 0.8615
+   },
+   "Melanoma": {
+    "lung": 0.95,
+    "skin": 0.8636,
+    "liver": 0.8675,
+    "brain": 0.8747
+   },
+   "Colorectal": {
+    "liver": 0.95,
+    "lung": 0.9022,
+    "bone": 0.6599,
+    "peritoneum": 0.8712
+   }
+  },
+  "loss": 4.8025,
+  "best_iter": 5
+ }
+]

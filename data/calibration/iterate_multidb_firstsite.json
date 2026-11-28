@@ -1,0 +1,118 @@
+{
+ "_note": "multidb calibrated parameters (see CALIBRATION.md, params_provenance.csv).",
+ "months": 120,
+ "levy_weights": {
+  "clear": 1,
+  "detach": 7,
+  "fail": 2,
+  "colonize": 14,
+  "exit": 4
+ },
+ "cell_init": {
+  "immune_evasion_lo": 0.3,
+  "immune_evasion_span": 0.4
+ },
+ "fit_mix": [
+  0.55,
+  0.45
+ ],
+ "shed_rate": 0.0908878772436299,
+ "circ_clear_p": 0.009237775767361367,
+ "arrest_p": 1.0,
+ "seed_threshold": 0.0,
+ "dorm_clear_p": 0.01,
+ "exit_p": 0.005,
+ "col_threshold_pref": 0.3,
+ "col_threshold_other": 0.42,
+ "col_accept": 0.65,
+ "dormancy": {
+  "initial_depth": 0.8,
+  "restore_rate": 0.25,
+  "exit_factor": 0.5,
+  "fail_gain": 0.2,
+  "high_cutoff": 0.5
+ },
+ "salience": {
+  "valuation_threshold": 0.6253761789660666,
+  "weights": [
+   0.3,
+   0.25,
+   0.25,
+   0.2
+  ],
+  "weights_tension": [
+   0.5,
+   0.25,
+   0.1,
+   0.2
+  ],
+  "tension_hi": 0.8
+ },
+ "homeostasis": {
+  "rest_load": 40,
+  "rest_bump": 0.2
+ },
+ "cancers": {
+  "Prostate": {
+   "seed": 17,
+   "organ_permissiveness": {
+    "bone": 0.95,
+    "lung": 0.584437769339664,
+    "liver": 0.567507434667367,
+    "lymph": 0.8182534625245486
+   },
+   "overrides": {
+    "exit_p": 0.007201387688984201
+   }
+  },
+  "ER+ Breast": {
+   "seed": 42,
+   "organ_permissiveness": {
+    "bone": 0.95,
+    "lung": 0.6987715762294896,
+    "liver": 0.7910783214824424,
+    "brain": 0.5335505949334239
+   },
+   "overrides": {
+    "exit_p": 0.08297320443123225
+   }
+  },
+  "Lung": {
+   "seed": 99,
+   "organ_permissiveness": {
+    "lung": 0.95,
+    "bone": 0.9313725490196078,
+    "liver": 0.6734734420108853,
+    "brain": 0.8257368314286734
+   },
+   "overrides": {
+    "exit_p": 1.7859545372190608
+   }
+  },
+  "Melanoma": {
+   "seed": 123,
+   "organ_permissiveness": {
+    "lung": 0.95,
+    "skin": 0.8724102963710578,
+    "liver": 0.7876208690061021,
+    "brain": 0.8220479143584213
+   },
+   "overrides": {
+    "exit_p": 0.13917484682313191
+   }
+  },
+  "Colorectal": {
+   "seed": 77,
+   "organ_permissiveness": {
+    "liver": 0.95,
+    "lung": 0.7062921591813427,
+    "bone": 0.4974509413655653,
+    "peritoneum": 0.7328699796143117
+   },
+   "overrides": {
+    "exit_p": 0.35157546005002793
+   }
+  }
+ },
+ "frailty_k": 0.06026749918963924
+}

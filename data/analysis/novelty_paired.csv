@@ -1,0 +1,20 @@
+finding,comparison,estimate,lo,hi,n,file,note
+onset dependence (paired): P(elim) start1 - start108,colonization_barrier=0.3 [OFF],0.005625,0.003999999999999999,0.0072499999999999995,8000,data/sweep/raw_03_timing.csv.gz,
+onset dependence (paired): P(elim) start1 - start108,colonization_barrier=0.3 [ON],0.0005555555555555556,0.0,0.001,9000,data/sweep/raw_03_timing.csv.gz,
+onset dependence OFF minus ON (sponge flattens timing if >0),colonization_barrier=0.3,0.005125,0.0035000000000000005,0.006625000000000001,8000,data/sweep/raw_03_timing.csv.gz,
+onset dependence (paired): P(elim) start1 - start108,dorm_clear_mult=20 [OFF],0.0736,0.06659999999999999,0.0804,5000,data/sweep/raw_03_timing.csv.gz,
+onset dependence (paired): P(elim) start1 - start108,dorm_clear_mult=20 [ON],0.019,0.0155,0.0225,8000,data/sweep/raw_03_timing.csv.gz,
+onset dependence OFF minus ON (sponge flattens timing if >0),dorm_clear_mult=20,0.054,0.047195,0.0616,5000,data/sweep/raw_03_timing.csv.gz,
+onset dependence (paired): P(elim) start1 - start108,organ_perm_scale=0.4 [OFF],0.06866666666666667,0.062162499999999996,0.07516666666666666,6000,data/sweep/raw_03_timing.csv.gz,
+onset dependence (paired): P(elim) start1 - start108,organ_perm_scale=0.4 [ON],0.018333333333333333,0.014777777777777779,0.021558333333333332,9000,data/sweep/raw_03_timing.csv.gz,
+onset dependence OFF minus ON (sponge flattens timing if >0),organ_perm_scale=0.4,0.049666666666666665,0.043,0.05700833333333333,6000,data/sweep/raw_03_timing.csv.gz,
+onset dependence (paired): P(elim) start1 - start108,shed_mult=0.25 [OFF],0.1246,0.1152,0.133805,5000,data/sweep/raw_03_timing.csv.gz,
+onset dependence (paired): P(elim) start1 - start108,shed_mult=0.25 [ON],0.133,0.12449583333333336,0.14183333333333337,6000,data/sweep/raw_03_timing.csv.gz,
+onset dependence OFF minus ON (sponge flattens timing if >0),shed_mult=0.25,-0.0074,-0.0162,0.0017999999999999995,5000,data/sweep/raw_03_timing.csv.gz,
+onset dependence (paired): P(elim) start1 - start108,sp_kill=0.05 [ON],0.03875,0.034624999999999996,0.042874999999999996,8000,data/sweep/raw_03_timing.csv.gz,
+onset dependence (paired): P(elim) start1 - start108,valuation_threshold+0.1 [OFF],0.09916666666666667,0.0915,0.10683333333333334,6000,data/sweep/raw_03_timing.csv.gz,
+onset dependence (paired): P(elim) start1 - start108,valuation_threshold+0.1 [ON],0.017888888888888888,0.01422222222222222,0.021666666666666667,9000,data/sweep/raw_03_timing.csv.gz,
+onset dependence OFF minus ON (sponge flattens timing if >0),valuation_threshold+0.1,0.08133333333333333,0.07316249999999999,0.08949999999999998,6000,data/sweep/raw_03_timing.csv.gz,
+efficacy ceiling decomposition: runs whose only survivors are sponge-held,dorm_clear_mult=100 [ON],0.248,0.2314666210427452,0.265306657266873,2500,data/sweep/raw_01_single_lever.csv.gz,"P(overt)=0.015; sponge-held circ cells mean=0.67, dorm-held mean=0.01"
+efficacy ceiling decomposition: runs whose only survivors are sponge-held,valuation_threshold=0.948 [ON],0.2384,0.22210604711472695,0.25549668941621007,2500,data/sweep/raw_01_single_lever.csv.gz,"P(overt)=0.000; sponge-held circ cells mean=0.64, dorm-held mean=0.00"
+efficacy ceiling decomposition: runs whose only survivors are sponge-held,dorm_clear_mult=20 [ON],0.1688,0.15462727897393647,0.18398902966156183,2500,data/sweep/raw_01_single_lever.csv.gz,"P(overt)=0.064; sponge-held circ cells mean=0.66, dorm-held mean=0.05"

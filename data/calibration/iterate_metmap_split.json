@@ -1,0 +1,153 @@
+{
+ "_note": "multidb calibrated parameters (see CALIBRATION.md, params_provenance.csv).",
+ "months": 120,
+ "levy_weights": {
+  "clear": 1,
+  "detach": 7,
+  "fail": 2,
+  "colonize": 14,
+  "exit": 4
+ },
+ "cell_init": {
+  "immune_evasion_lo": 0.3,
+  "immune_evasion_span": 0.4
+ },
+ "fit_mix": [
+  0.55,
+  0.45
+ ],
+ "shed_rate": 0.09106085118708891,
+ "circ_clear_p": 0.00914017167311748,
+ "arrest_p": 1.0,
+ "seed_threshold": 0.0,
+ "dorm_clear_p": 0.01,
+ "exit_p": 0.005,
+ "col_threshold_pref": 0.3,
+ "col_threshold_other": 0.42,
+ "col_accept": 0.65,
+ "dormancy": {
+  "initial_depth": 0.8,
+  "restore_rate": 0.25,
+  "exit_factor": 0.5,
+  "fail_gain": 0.2,
+  "high_cutoff": 0.5
+ },
+ "salience": {
+  "valuation_threshold": 0.5762306680034182,
+  "weights": [
+   0.3,
+   0.25,
+   0.25,
+   0.2
+  ],
+  "weights_tension": [
+   0.5,
+   0.25,
+   0.1,
+   0.2
+  ],
+  "tension_hi": 0.8
+ },
+ "homeostasis": {
+  "rest_load": 40,
+  "rest_bump": 0.2
+ },
+ "cancers": {
+  "Prostate": {
+   "seed": 17,
+   "organ_permissiveness": {
+    "bone": 0.308108108108108,
+    "lung": 0.95,
+    "liver": 0.88581081081081,
+    "lymph": 0.7146396396396393
+   },
+   "overrides": {
+    "exit_p": 2.833713447816585
+   },
+   "preferred": "bone",
+   "organ_arrival": {
+    "bone": 0.9974342465948035,
+    "lung": 0.000855251135065517,
+    "liver": 0.000855251135065517,
+    "lymph": 0.000855251135065517
+   }
+  },
+  "ER+ Breast": {
+   "seed": 42,
+   "organ_permissiveness": {
+    "bone": 0.33489208633093515,
+    "lung": 0.95,
+    "liver": 0.676618705035971,
+    "brain": 0.5399280575539561
+   },
+   "overrides": {
+    "exit_p": 1.9190669635834412
+   },
+   "preferred": "bone",
+   "organ_arrival": {
+    "bone": 0.9471356915184959,
+    "lung": 0.0021581572333559218,
+    "liver": 0.01910824029290378,
+    "brain": 0.03159791095524447
+   }
+  },
+  "Lung": {
+   "seed": 99,
+   "organ_permissiveness": {
+    "lung": 0.9500000000000001,
+    "bone": 0.46195320447609334,
+    "liver": 0.8098677517802642,
+    "brain": 0.3653102746693791
+   },
+   "overrides": {
+    "exit_p": 50.0
+   },
+   "preferred": "lung",
+   "organ_arrival": {
+    "lung": 0.0005390984951161461,
+    "bone": 0.00650651189863494,
+    "liver": 0.0005390984951161461,
+    "brain": 0.9924152911111328
+   }
+  },
+  "Melanoma": {
+   "seed": 123,
+   "organ_permissiveness": {
+    "lung": 0.9499999999999998,
+    "skin": 0.7636686991869918,
+    "liver": 0.8080792682926828,
+    "brain": 0.5329268292682925
+   },
+   "overrides": {
+    "exit_p": 2.5868540677751395
+   },
+   "preferred": "lung",
+   "organ_arrival": {
+    "lung": 0.059886241653903945,
+    "skin": 0.12350063042348412,
+    "liver": 0.10120299564763342,
+    "brain": 0.7154101322749784
+   }
+  },
+  "Colorectal": {
+   "seed": 77,
+   "organ_permissiveness": {
+    "liver": 0.7028455284552845,
+    "lung": 0.9499999999999998,
+    "bone": 0.7337398373983741,
+    "peritoneum": 0.7955284552845527
+   },
+   "overrides": {
+    "exit_p": 0.16469167761779946
+   },
+   "preferred": "liver",
+   "organ_arrival": {
+    "liver": 0.42922469151101683,
+    "lung": 0.18011694593678274,
+    "bone": 0.12944925468822868,
+    "peritoneum": 0.2612091078639717
+   }
+  }
+ },
+ "frailty_k": 0.05764800999999997
+}

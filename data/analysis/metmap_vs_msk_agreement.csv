@@ -1,0 +1,6 @@
+cancer,organs,fitted_perm,metmap_penetrance,msk_involvement,spearman_fittedperm_vs_metmap,spearman_msk_vs_metmap,metmap_top,msk_top
+Prostate,bone;lung;liver,0.950;0.660;0.693,0.036;0.214;0.196,0.473;0.102;0.113,-1.0,-1.0,lung,bone
+ER+ Breast,bone;lung;liver;brain,0.950;0.785;0.894;0.715,0.000;0.092;0.051;0.031,0.396;0.180;0.307;0.117,-0.39999999999999997,-0.39999999999999997,lung,bone
+Lung,lung;bone;liver;brain,0.950;0.931;0.792;0.872,0.243;0.092;0.199;0.062,0.323;0.309;0.145;0.222,0.39999999999999997,0.39999999999999997,lung,lung
+Melanoma,lung;liver;brain,0.950;0.880;0.885,0.536;0.448;0.279,0.350;0.215;0.219,0.5,0.5,lung,lung
+Colorectal,liver;lung;bone,0.950;0.900;0.687,0.167;0.243;0.176,0.391;0.275;0.097,-0.5,-0.5,lung,liver
