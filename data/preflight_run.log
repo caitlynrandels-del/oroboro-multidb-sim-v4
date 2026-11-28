@@ -1,0 +1,51 @@
+dataset PASS 25779 data lines (incl. any comment header lines)
+dataset PASS 25779 data lines (incl. any comment header lines)
+dataset PASS 125873 data lines (incl. any comment header lines)
+dataset PASS 1786 data lines (incl. any comment header lines)
+dataset PASS 296 data lines (incl. any comment header lines)
+dataset PASS 45 data lines (incl. any comment header lines)
+dataset PASS 25 files
+dataset PASS 25 xlsx files
+targets PASS 5 rows (rebuilt from raw this run)
+targets PASS 25 rows (rebuilt from raw this run)
+targets PASS 30 rows (rebuilt from raw this run)
+targets PASS 48 rows (rebuilt from raw this run)
+targets PASS 52 rows (rebuilt from raw this run)
+targets PASS 6 rows (rebuilt from raw this run)
+targets PASS 5 rows (rebuilt from raw this run)
+targets PASS T_DTC=0.306, T_CIRC_LOSS=0.179, T_EVER_DORM=0.361
+sponge PASS 0 mismatches / 200
+sponge PASS 0 mismatches / 100
+sponge PASS 65 / 100 runs differ from OFF
+sponge PASS 0 failures / 100
+observers PASS 0 mismatches / 100
+reconciliation PASS 0 inconsistent / 100
+reconciliation PASS 0 inconsistent / 100
+sponge PASS peak fill 0.8486|0.0000|0.0996|0.0996|0.2572, cap stretch 1.737911713182149
+layer PASS changed 0/50 (16x shed), disabled-vs-absent mismatches 0, reconciliation failures 0
+layer PASS changed 50/50 (16x shed), disabled-vs-absent mismatches 0, reconciliation failures 0
+layer PASS changed 0/50 (16x shed), disabled-vs-absent mismatches 0, reconciliation failures 0
+layer PASS changed 50/50 (16x shed), disabled-vs-absent mismatches 0, reconciliation failures 0
+layer PASS changed 0/50 (16x shed), disabled-vs-absent mismatches 0, reconciliation failures 0
+layer PASS changed 0/50 (16x shed), disabled-vs-absent mismatches 0, reconciliation failures 0
+layer PASS changed 47/50 (16x shed), disabled-vs-absent mismatches 0, reconciliation failures 0
+layer PASS changed 44/50 (16x shed), disabled-vs-absent mismatches 0, reconciliation failures 0
+layer PASS changed 50/50 (16x shed), disabled-vs-absent mismatches 0, reconciliation failures 0
+layer PASS changed 50/50 (16x shed), disabled-vs-absent mismatches 0, reconciliation failures 0
+layer PASS changed 45/50 (16x shed), disabled-vs-absent mismatches 0, reconciliation failures 0
+layer PASS changed 47/50 (16x shed), disabled-vs-absent mismatches 0, reconciliation failures 0
+layer PASS changed 47/50 (16x shed), disabled-vs-absent mismatches 0, reconciliation failures 0
+layer PASS changed 40/50 (16x shed), disabled-vs-absent mismatches 0, reconciliation failures 0
+update sequence PASS exit 0; iterate records 1 (verified 1), initial 1, best-select 1, final-write 1; test log entry: 2026-11-26T17:48:19-08:00 'calibrate preflight_tiny iterate 0 -> 1'
+update sequence PASS clamp/type-fix corrections=2; NaN update rejected (committed=False)
+update sequence PASS 2 register records, all verified
+[pf_stoprule] batch 1: active 2, stopped 0/2, runs 200, 1s
+[pf_stoprule] batch 2: active 2, stopped 0/2, runs 400, 1s
+[pf_stoprule] batch 3: active 2, stopped 2/2, runs 600, 1s
+[pf_stoprule] 2 conditions, 600 runs, 1s, recon_bad=0/30, observer_mismatch=0/30, stop rule: 2 precision / 0 cap (target hw 0.06, cap 200/type)
+[pf_stopcap] batch 1: active 1, stopped 0/1, runs 100, 0s
+[pf_stopcap] batch 2: active 1, stopped 1/1, runs 200, 0s
+[pf_stopcap] 1 conditions, 200 runs, 0s, recon_bad=0/15, observer_mismatch=0/15, stop rule: 0 precision / 1 cap (target hw 0.06, cap 40/type)
+stop rule PASS precision test: seeds/type [60, 60], max hw [0.0554, 0.0552]; cap test (cap 40): reason cap, seeds 40
+stop rule PASS batch 200/type, min 400/type, caps (seeds/type) {'00_baseline': 6000, '08_layer_ablation': 2400, '03_timing': 2400, '04_pairs': 2400, '07_saturation': 2400}
+PREFLIGHT PASS 2026-11-26 05:48:22 PM PT

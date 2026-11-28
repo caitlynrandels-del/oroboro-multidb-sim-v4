@@ -1,0 +1,1001 @@
+pset,cancer,seed,drift_before_replay,consistent_after_reconcile,same_with_observers,bk_conservation_ok,bk_levy_matches_model,census_delta_absorbed,census_delta_squeezed_at_end,levy_spill,levy_sat_months,census_sat_months,bg_withheld,bg_diag_fail,shed
+OFF,Prostate,17000,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,2
+OFF,Prostate,17001,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Prostate,17002,True,True,True,True,True,194.0,1.1026734952909867e-05,0.0,0,0,41,0,51
+OFF,Prostate,17003,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Prostate,17004,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Prostate,17005,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Prostate,17006,False,True,True,True,True,1.0,2.0370359763344877e-10,0.0,0,0,41,0,1
+OFF,Prostate,17007,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,3
+OFF,Prostate,17008,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Prostate,17009,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Prostate,17010,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Prostate,17011,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Prostate,17012,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Prostate,17013,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Prostate,17014,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Prostate,17015,True,True,True,True,True,84.0,1.089168530848454e-05,0.0,0,0,41,0,26
+OFF,Prostate,17016,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Prostate,17017,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Prostate,17018,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Prostate,17019,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Prostate,17020,False,True,True,True,True,41.0,6.129330311951128e-06,0.0,0,0,41,0,4
+OFF,Prostate,17021,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Prostate,17022,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Prostate,17023,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Prostate,17024,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Prostate,17025,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Prostate,17026,False,True,True,True,True,36.0,6.127992870517916e-06,0.0,0,0,41,0,2
+OFF,Prostate,17027,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Prostate,17028,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Prostate,17029,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Prostate,17030,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,1
+OFF,Prostate,17031,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Prostate,17032,False,True,True,True,True,41.0,6.129330311951128e-06,0.0,0,0,41,0,6
+OFF,Prostate,17033,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,1
+OFF,Prostate,17034,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Prostate,17035,False,True,True,True,True,12.0,5.708732996789328e-06,0.0,0,0,41,0,1
+OFF,Prostate,17036,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,3
+OFF,Prostate,17037,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,1
+OFF,Prostate,17038,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Prostate,17039,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,1
+OFF,Prostate,17040,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,2
+OFF,Prostate,17041,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,1
+OFF,Prostate,17042,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Prostate,17043,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Prostate,17044,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,2
+OFF,Prostate,17045,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,1
+OFF,Prostate,17046,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Prostate,17047,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Prostate,17048,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Prostate,17049,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Prostate,17050,True,True,True,True,True,32.0,6.125125491232994e-06,0.0,0,0,41,0,7
+OFF,Prostate,17051,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Prostate,17052,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Prostate,17053,False,True,True,True,True,34.0,6.688055268434347e-07,0.0,0,0,41,0,19
+OFF,Prostate,17054,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Prostate,17055,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Prostate,17056,False,True,True,True,True,28.0,6.118125053525657e-06,0.0,0,0,41,0,13
+OFF,Prostate,17057,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Prostate,17058,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Prostate,17059,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Prostate,17060,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Prostate,17061,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Prostate,17062,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Prostate,17063,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Prostate,17064,False,True,True,True,True,34.0,6.126873893235994e-06,0.0,0,0,41,0,12
+OFF,Prostate,17065,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,3
+OFF,Prostate,17066,True,True,True,True,True,145.0,1.101559270554258e-05,0.0,0,0,41,0,35
+OFF,Prostate,17067,True,True,True,True,True,29.0,7.3441214862183676e-06,0.0,0,0,41,0,27
+OFF,Prostate,17068,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,1
+OFF,Prostate,17069,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Prostate,17070,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Prostate,17071,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Prostate,17072,True,True,True,True,True,77.0,1.1000208461401937e-05,0.0,0,0,41,0,53
+OFF,Prostate,17073,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,1
+OFF,Prostate,17074,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Prostate,17075,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,3
+OFF,Prostate,17076,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,3
+OFF,Prostate,17077,False,True,True,True,True,20.0,6.059308280872419e-06,0.0,0,0,41,0,6
+OFF,Prostate,17078,True,True,True,True,True,69.0,1.1000208461401937e-05,0.0,0,0,41,0,21
+OFF,Prostate,17079,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Prostate,17080,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,4
+OFF,Prostate,17081,False,True,True,True,True,16.0,5.957438504793795e-06,0.0,0,0,41,0,4
+OFF,Prostate,17082,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,1
+OFF,Prostate,17083,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Prostate,17084,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,5
+OFF,Prostate,17085,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,1
+OFF,Prostate,17086,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Prostate,17087,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,1
+OFF,Prostate,17088,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,9
+OFF,Prostate,17089,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Prostate,17090,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Prostate,17091,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Prostate,17092,True,True,True,True,True,237.0,1.1027579749412617e-05,0.0,0,0,41,0,65
+OFF,Prostate,17093,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Prostate,17094,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Prostate,17095,True,True,True,True,True,49.0,1.0052131391559499e-05,0.0,0,0,41,0,16
+OFF,Prostate,17096,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Prostate,17097,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Prostate,17098,False,True,True,True,True,36.0,6.127992870517916e-06,0.0,0,0,41,0,6
+OFF,Prostate,17099,True,True,True,True,True,107.0,1.1026734952909867e-05,0.0,0,0,41,0,32
+OFF,ER+ Breast,42000,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,1
+OFF,ER+ Breast,42001,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,ER+ Breast,42002,False,True,True,True,True,36.0,1.0465101610832943e-05,0.0,0,0,41,0,5
+OFF,ER+ Breast,42003,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,2
+OFF,ER+ Breast,42004,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,ER+ Breast,42005,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,ER+ Breast,42006,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,ER+ Breast,42007,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,2
+OFF,ER+ Breast,42008,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,ER+ Breast,42009,True,True,True,True,True,46.0,7.467860020306191e-07,0.0,0,0,41,0,20
+OFF,ER+ Breast,42010,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,ER+ Breast,42011,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,ER+ Breast,42012,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,ER+ Breast,42013,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,ER+ Breast,42014,False,True,True,True,True,79.0,1.1022332740553832e-05,0.0,0,0,41,0,18
+OFF,ER+ Breast,42015,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,ER+ Breast,42016,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,ER+ Breast,42017,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,ER+ Breast,42018,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,1
+OFF,ER+ Breast,42019,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,ER+ Breast,42020,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,1
+OFF,ER+ Breast,42021,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,ER+ Breast,42022,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,ER+ Breast,42023,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,ER+ Breast,42024,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,ER+ Breast,42025,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,1
+OFF,ER+ Breast,42026,True,True,True,True,True,99.0,1.1027579749412617e-05,0.0,0,0,41,0,32
+OFF,ER+ Breast,42027,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,1
+OFF,ER+ Breast,42028,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,1
+OFF,ER+ Breast,42029,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,ER+ Breast,42030,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,1
+OFF,ER+ Breast,42031,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,ER+ Breast,42032,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,ER+ Breast,42033,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,ER+ Breast,42034,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,3
+OFF,ER+ Breast,42035,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,3
+OFF,ER+ Breast,42036,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,2
+OFF,ER+ Breast,42037,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,ER+ Breast,42038,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,ER+ Breast,42039,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,ER+ Breast,42040,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,ER+ Breast,42041,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,ER+ Breast,42042,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,1
+OFF,ER+ Breast,42043,True,True,True,True,True,72.0,1.0991074784531155e-05,0.0,0,0,41,0,25
+OFF,ER+ Breast,42044,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,2
+OFF,ER+ Breast,42045,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,ER+ Breast,42046,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,ER+ Breast,42047,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,ER+ Breast,42048,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,ER+ Breast,42049,False,True,True,True,True,1.0,4.97323236409787e-10,0.0,0,0,41,0,4
+OFF,ER+ Breast,42050,False,True,True,True,True,41.0,6.129330311951128e-06,0.0,0,0,41,0,3
+OFF,ER+ Breast,42051,True,True,True,True,True,60.0,1.0891556546987008e-05,0.0,0,0,41,0,10
+OFF,ER+ Breast,42052,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,ER+ Breast,42053,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,ER+ Breast,42054,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,4
+OFF,ER+ Breast,42055,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,ER+ Breast,42056,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,ER+ Breast,42057,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,2
+OFF,ER+ Breast,42058,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,ER+ Breast,42059,True,True,True,True,True,85.0,1.1022332740553832e-05,0.0,0,0,41,0,9
+OFF,ER+ Breast,42060,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,ER+ Breast,42061,True,True,True,True,True,36.0,1.0033295410701716e-05,0.0,0,0,41,0,13
+OFF,ER+ Breast,42062,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,15
+OFF,ER+ Breast,42063,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,ER+ Breast,42064,False,True,True,True,True,68.0,1.0968247145890698e-05,0.0,0,0,41,0,17
+OFF,ER+ Breast,42065,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,ER+ Breast,42066,False,True,True,True,True,76.0,1.0401023051690559e-05,0.0,0,0,41,0,24
+OFF,ER+ Breast,42067,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,15
+OFF,ER+ Breast,42068,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,ER+ Breast,42069,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,3
+OFF,ER+ Breast,42070,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,2
+OFF,ER+ Breast,42071,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,ER+ Breast,42072,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,ER+ Breast,42073,False,True,True,True,True,4.0,1.0186977607862871e-07,0.0,0,0,41,0,26
+OFF,ER+ Breast,42074,False,True,True,True,True,24.0,6.101034141154228e-06,0.0,0,0,41,0,6
+OFF,ER+ Breast,42075,False,True,True,True,True,28.0,3.363474818269561e-07,0.0,0,0,41,0,3
+OFF,ER+ Breast,42076,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,ER+ Breast,42077,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,ER+ Breast,42078,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,ER+ Breast,42079,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,ER+ Breast,42080,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,4
+OFF,ER+ Breast,42081,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,ER+ Breast,42082,False,True,True,True,True,16.0,5.957438504793795e-06,0.0,0,0,41,0,6
+OFF,ER+ Breast,42083,True,True,True,True,True,68.0,1.0999203381103999e-05,0.0,0,0,41,0,12
+OFF,ER+ Breast,42084,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,ER+ Breast,42085,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,ER+ Breast,42086,True,True,True,True,True,41.0,6.129330311951128e-06,0.0,0,0,41,0,16
+OFF,ER+ Breast,42087,True,True,True,True,True,41.0,6.129330311951128e-06,0.0,0,0,41,0,4
+OFF,ER+ Breast,42088,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,ER+ Breast,42089,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,ER+ Breast,42090,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,1
+OFF,ER+ Breast,42091,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,ER+ Breast,42092,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,18
+OFF,ER+ Breast,42093,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,ER+ Breast,42094,False,True,True,True,True,13.0,4.97613436033457e-07,0.0,0,0,41,0,5
+OFF,ER+ Breast,42095,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,ER+ Breast,42096,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,ER+ Breast,42097,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,3
+OFF,ER+ Breast,42098,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,ER+ Breast,42099,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,13
+OFF,Lung,99000,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Lung,99001,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,8
+OFF,Lung,99002,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Lung,99003,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Lung,99004,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Lung,99005,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Lung,99006,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Lung,99007,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Lung,99008,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Lung,99009,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Lung,99010,False,True,True,True,True,49.0,6.135778592145964e-06,0.0,0,0,41,0,5
+OFF,Lung,99011,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Lung,99012,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,1
+OFF,Lung,99013,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Lung,99014,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Lung,99015,True,True,True,True,True,65.0,1.0972155388086695e-05,6.582971317148775,0,0,41,0,37
+OFF,Lung,99016,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Lung,99017,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Lung,99018,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Lung,99019,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Lung,99020,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Lung,99021,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,2
+OFF,Lung,99022,True,True,True,True,True,82.0,1.1026734952909867e-05,0.0,0,0,41,0,25
+OFF,Lung,99023,True,True,True,True,True,41.0,6.129330311951128e-06,0.0,0,0,41,0,6
+OFF,Lung,99024,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,4
+OFF,Lung,99025,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Lung,99026,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Lung,99027,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,9
+OFF,Lung,99028,True,True,True,True,True,35.0,6.27019184185906e-06,0.0,0,0,41,0,23
+OFF,Lung,99029,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Lung,99030,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Lung,99031,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Lung,99032,False,True,True,True,True,8.0,5.101541815137802e-06,0.0,0,0,41,0,1
+OFF,Lung,99033,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Lung,99034,False,True,True,True,True,20.0,1.016583238387852e-06,0.0,0,0,41,0,2
+OFF,Lung,99035,True,True,True,True,True,24.0,1.717288442792303e-07,0.0,0,0,41,0,14
+OFF,Lung,99036,False,True,True,True,True,7.0,3.070523393917662e-09,0.0,0,0,41,0,11
+OFF,Lung,99037,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,4
+OFF,Lung,99038,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Lung,99039,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,1
+OFF,Lung,99040,True,True,True,True,True,96.0,1.1026734952909867e-05,0.0,0,0,41,0,23
+OFF,Lung,99041,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Lung,99042,True,True,True,True,True,113.0,1.1022332740553832e-05,0.0,0,0,41,0,33
+OFF,Lung,99043,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Lung,99044,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,6
+OFF,Lung,99045,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Lung,99046,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,3
+OFF,Lung,99047,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Lung,99048,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Lung,99049,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,8
+OFF,Lung,99050,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Lung,99051,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Lung,99052,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Lung,99053,True,True,True,True,True,113.0,1.10233844585227e-05,70.55593793602176,0,0,41,0,44
+OFF,Lung,99054,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Lung,99055,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,3
+OFF,Lung,99056,True,True,True,True,True,4.0,6.071911816515249e-07,0.0,0,0,41,0,5
+OFF,Lung,99057,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Lung,99058,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,2
+OFF,Lung,99059,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,1
+OFF,Lung,99060,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Lung,99061,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,1
+OFF,Lung,99062,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Lung,99063,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Lung,99064,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Lung,99065,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Lung,99066,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Lung,99067,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,1
+OFF,Lung,99068,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Lung,99069,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Lung,99070,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Lung,99071,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,2
+OFF,Lung,99072,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Lung,99073,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Lung,99074,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Lung,99075,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Lung,99076,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,1
+OFF,Lung,99077,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,9
+OFF,Lung,99078,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Lung,99079,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Lung,99080,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Lung,99081,False,True,True,True,True,51.0,1.0839366443024198e-05,6.360458611240446,0,0,41,0,20
+OFF,Lung,99082,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Lung,99083,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Lung,99084,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Lung,99085,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Lung,99086,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,1
+OFF,Lung,99087,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Lung,99088,True,True,True,True,True,119.0,1.1026734952909867e-05,0.3410653227987055,0,0,41,0,27
+OFF,Lung,99089,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,3
+OFF,Lung,99090,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Lung,99091,True,True,True,True,True,3.0,1.1301307909562063e-08,0.0,0,0,41,0,2
+OFF,Lung,99092,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,1
+OFF,Lung,99093,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Lung,99094,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Lung,99095,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,5
+OFF,Lung,99096,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,6
+OFF,Lung,99097,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Lung,99098,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Lung,99099,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Melanoma,123000,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Melanoma,123001,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Melanoma,123002,False,True,True,True,True,16.0,5.957438504793795e-06,0.0,0,0,41,0,4
+OFF,Melanoma,123003,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Melanoma,123004,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Melanoma,123005,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,1
+OFF,Melanoma,123006,True,True,True,True,True,88.0,1.083736150038082e-05,0.0,0,0,41,0,15
+OFF,Melanoma,123007,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Melanoma,123008,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Melanoma,123009,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Melanoma,123010,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Melanoma,123011,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Melanoma,123012,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,3
+OFF,Melanoma,123013,False,True,True,True,True,41.0,6.129330311951128e-06,0.0,0,0,41,0,6
+OFF,Melanoma,123014,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Melanoma,123015,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Melanoma,123016,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Melanoma,123017,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,2
+OFF,Melanoma,123018,False,True,True,True,True,24.0,6.101034141154228e-06,0.0,0,0,41,0,2
+OFF,Melanoma,123019,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Melanoma,123020,False,True,True,True,True,13.0,1.1205258425474143e-08,0.0,0,0,41,0,4
+OFF,Melanoma,123021,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Melanoma,123022,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,3
+OFF,Melanoma,123023,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Melanoma,123024,True,True,True,True,True,79.0,1.0941753763970825e-05,0.0,0,0,41,0,16
+OFF,Melanoma,123025,True,True,True,True,True,36.0,6.127992870517916e-06,0.0,0,0,41,0,14
+OFF,Melanoma,123026,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,4
+OFF,Melanoma,123027,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,3
+OFF,Melanoma,123028,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Melanoma,123029,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Melanoma,123030,True,True,True,True,True,49.0,1.0052131391559499e-05,0.0,0,0,41,0,30
+OFF,Melanoma,123031,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,1
+OFF,Melanoma,123032,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Melanoma,123033,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,3
+OFF,Melanoma,123034,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,1
+OFF,Melanoma,123035,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Melanoma,123036,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Melanoma,123037,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Melanoma,123038,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Melanoma,123039,True,True,True,True,True,15.0,7.93804256351274e-07,0.0,0,0,41,0,6
+OFF,Melanoma,123040,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Melanoma,123041,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Melanoma,123042,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Melanoma,123043,False,True,True,True,True,28.0,6.118125053525657e-06,0.0,0,0,41,0,5
+OFF,Melanoma,123044,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,7
+OFF,Melanoma,123045,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,2
+OFF,Melanoma,123046,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Melanoma,123047,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Melanoma,123048,False,True,True,True,True,55.0,1.0692191958420285e-05,0.0,0,0,41,0,21
+OFF,Melanoma,123049,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,1
+OFF,Melanoma,123050,True,True,True,True,True,57.0,7.758795292333465e-06,0.0,0,0,41,0,28
+OFF,Melanoma,123051,False,True,True,True,True,13.0,3.8058730203367606e-06,0.0,0,0,41,0,15
+OFF,Melanoma,123052,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Melanoma,123053,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,1
+OFF,Melanoma,123054,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Melanoma,123055,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,2
+OFF,Melanoma,123056,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Melanoma,123057,True,True,True,True,True,41.0,6.129330311951128e-06,0.0,0,0,41,0,2
+OFF,Melanoma,123058,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,6
+OFF,Melanoma,123059,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,2
+OFF,Melanoma,123060,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Melanoma,123061,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,2
+OFF,Melanoma,123062,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Melanoma,123063,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Melanoma,123064,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Melanoma,123065,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Melanoma,123066,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Melanoma,123067,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Melanoma,123068,True,True,True,True,True,18.0,5.957805171269535e-06,0.0,0,0,41,0,11
+OFF,Melanoma,123069,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Melanoma,123070,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Melanoma,123071,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,8
+OFF,Melanoma,123072,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,1
+OFF,Melanoma,123073,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Melanoma,123074,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Melanoma,123075,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Melanoma,123076,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Melanoma,123077,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Melanoma,123078,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Melanoma,123079,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Melanoma,123080,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Melanoma,123081,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Melanoma,123082,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Melanoma,123083,True,True,True,True,True,57.0,1.0839366443024198e-05,0.0,0,0,41,0,24
+OFF,Melanoma,123084,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Melanoma,123085,False,True,True,True,True,36.0,1.0033295410701716e-05,0.0,0,0,41,0,12
+OFF,Melanoma,123086,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Melanoma,123087,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Melanoma,123088,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Melanoma,123089,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Melanoma,123090,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Melanoma,123091,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Melanoma,123092,True,True,True,True,True,57.0,1.0747166927195376e-05,0.0,0,0,41,0,7
+OFF,Melanoma,123093,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Melanoma,123094,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,5
+OFF,Melanoma,123095,False,True,True,True,True,8.0,1.435956363604351e-07,0.0,0,0,41,0,22
+OFF,Melanoma,123096,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Melanoma,123097,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Melanoma,123098,False,True,True,True,True,65.0,1.096508448231721e-05,0.0,0,0,41,0,11
+OFF,Melanoma,123099,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Colorectal,77000,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Colorectal,77001,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Colorectal,77002,False,True,True,True,True,41.0,6.129330311951128e-06,0.0,0,0,41,0,15
+OFF,Colorectal,77003,True,True,True,True,True,47.0,1.0512168983709872e-05,0.0,0,0,41,0,21
+OFF,Colorectal,77004,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Colorectal,77005,True,True,True,True,True,63.0,1.0862739595680898e-05,0.0,0,0,41,0,9
+OFF,Colorectal,77006,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Colorectal,77007,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Colorectal,77008,False,True,True,True,True,68.0,1.096465105067755e-05,0.0,0,0,41,0,20
+OFF,Colorectal,77009,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Colorectal,77010,True,True,True,True,True,32.0,6.125125491232994e-06,0.0,0,0,41,0,12
+OFF,Colorectal,77011,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,2
+OFF,Colorectal,77012,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Colorectal,77013,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Colorectal,77014,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Colorectal,77015,False,True,True,True,True,7.0,1.5874233886495089e-06,0.0,0,0,41,0,26
+OFF,Colorectal,77016,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,2
+OFF,Colorectal,77017,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,6
+OFF,Colorectal,77018,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,1
+OFF,Colorectal,77019,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Colorectal,77020,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Colorectal,77021,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Colorectal,77022,False,True,True,True,True,36.0,6.127992870517916e-06,0.0,0,0,41,0,3
+OFF,Colorectal,77023,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,4
+OFF,Colorectal,77024,True,True,True,True,True,41.0,6.129330311951128e-06,0.0,0,0,41,0,15
+OFF,Colorectal,77025,True,True,True,True,True,122.0,1.1027173423487632e-05,0.0,0,0,41,0,29
+OFF,Colorectal,77026,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Colorectal,77027,False,True,True,True,True,2.0,1.4123478904620026e-06,0.0,0,0,41,0,8
+OFF,Colorectal,77028,True,True,True,True,True,41.0,6.129330311951128e-06,0.0,0,0,41,0,8
+OFF,Colorectal,77029,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,8
+OFF,Colorectal,77030,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Colorectal,77031,True,True,True,True,True,12.0,1.0807399836346317e-08,0.0,0,0,41,0,18
+OFF,Colorectal,77032,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Colorectal,77033,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Colorectal,77034,True,True,True,True,True,1.0,4.97323236409787e-10,0.0,0,0,41,0,2
+OFF,Colorectal,77035,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Colorectal,77036,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,2
+OFF,Colorectal,77037,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Colorectal,77038,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Colorectal,77039,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,1
+OFF,Colorectal,77040,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Colorectal,77041,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,3
+OFF,Colorectal,77042,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,8
+OFF,Colorectal,77043,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Colorectal,77044,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Colorectal,77045,False,True,True,True,True,4.0,3.6191414693088826e-06,0.0,0,0,41,0,5
+OFF,Colorectal,77046,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Colorectal,77047,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Colorectal,77048,True,True,True,True,True,141.0,1.1026014582123257e-05,0.0,0,0,41,0,39
+OFF,Colorectal,77049,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Colorectal,77050,True,True,True,True,True,72.0,1.1000208461401937e-05,0.0,0,0,41,0,25
+OFF,Colorectal,77051,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Colorectal,77052,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,11
+OFF,Colorectal,77053,True,True,True,True,True,15.0,5.88865381770559e-07,0.0,0,0,41,0,28
+OFF,Colorectal,77054,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Colorectal,77055,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Colorectal,77056,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,15
+OFF,Colorectal,77057,False,True,True,True,True,1.0,1.2141680576410815e-09,0.0,0,0,41,0,4
+OFF,Colorectal,77058,True,True,True,True,True,76.0,1.096465105067755e-05,0.0,0,0,41,0,14
+OFF,Colorectal,77059,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,2
+OFF,Colorectal,77060,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,1
+OFF,Colorectal,77061,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Colorectal,77062,False,True,True,True,True,14.0,5.300467399218174e-06,0.0,0,0,41,0,25
+OFF,Colorectal,77063,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Colorectal,77064,True,True,True,True,True,52.0,1.0514377522430983e-05,0.0,0,0,41,0,24
+OFF,Colorectal,77065,True,True,True,True,True,45.0,9.666365206627735e-06,0.0,0,0,41,0,22
+OFF,Colorectal,77066,True,True,True,True,True,99.0,1.1017076764408191e-05,0.0,0,0,41,0,28
+OFF,Colorectal,77067,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Colorectal,77068,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,6
+OFF,Colorectal,77069,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Colorectal,77070,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,6
+OFF,Colorectal,77071,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Colorectal,77072,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Colorectal,77073,True,True,True,True,True,74.0,1.101559270554258e-05,0.0,0,0,41,0,16
+OFF,Colorectal,77074,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Colorectal,77075,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,3
+OFF,Colorectal,77076,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Colorectal,77077,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Colorectal,77078,False,True,True,True,True,41.0,6.129330311951128e-06,0.0,0,0,41,0,1
+OFF,Colorectal,77079,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Colorectal,77080,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Colorectal,77081,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Colorectal,77082,True,True,True,True,True,51.0,7.415459675989482e-06,0.0,0,0,41,0,15
+OFF,Colorectal,77083,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,9
+OFF,Colorectal,77084,False,True,True,True,True,24.0,6.101034141154228e-06,0.0,0,0,41,0,9
+OFF,Colorectal,77085,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Colorectal,77086,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,3
+OFF,Colorectal,77087,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Colorectal,77088,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Colorectal,77089,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Colorectal,77090,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Colorectal,77091,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Colorectal,77092,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Colorectal,77093,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Colorectal,77094,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Colorectal,77095,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,3
+OFF,Colorectal,77096,False,True,True,True,True,24.0,6.101034141154228e-06,0.0,0,0,41,0,8
+OFF,Colorectal,77097,False,True,True,True,True,20.0,6.059308280872419e-06,0.0,0,0,41,0,5
+OFF,Colorectal,77098,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+OFF,Colorectal,77099,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Prostate,17000,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,2
+ON,Prostate,17001,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Prostate,17002,True,True,True,True,True,170.0,1.1026734952909867e-05,0.0,0,0,41,0,51
+ON,Prostate,17003,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Prostate,17004,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Prostate,17005,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Prostate,17006,False,True,True,True,True,1.0,2.0370359763344877e-10,0.0,0,0,41,0,1
+ON,Prostate,17007,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,3
+ON,Prostate,17008,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Prostate,17009,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Prostate,17010,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Prostate,17011,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Prostate,17012,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Prostate,17013,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Prostate,17014,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Prostate,17015,True,True,True,True,True,56.0,1.061723539891411e-05,0.0,0,0,41,0,26
+ON,Prostate,17016,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Prostate,17017,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Prostate,17018,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Prostate,17019,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Prostate,17020,False,True,True,True,True,41.0,6.129330311951128e-06,0.0,0,0,41,0,4
+ON,Prostate,17021,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Prostate,17022,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Prostate,17023,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Prostate,17024,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Prostate,17025,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Prostate,17026,False,True,True,True,True,7.0,4.523541442440977e-06,0.0,0,0,41,0,2
+ON,Prostate,17027,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Prostate,17028,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Prostate,17029,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Prostate,17030,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,1
+ON,Prostate,17031,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Prostate,17032,False,True,True,True,True,5.0,5.101934178207819e-09,0.0,0,0,41,0,6
+ON,Prostate,17033,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,1
+ON,Prostate,17034,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Prostate,17035,False,True,True,True,True,4.0,6.071911816515249e-07,0.0,0,0,41,0,1
+ON,Prostate,17036,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,3
+ON,Prostate,17037,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,1
+ON,Prostate,17038,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Prostate,17039,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,1
+ON,Prostate,17040,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,2
+ON,Prostate,17041,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,1
+ON,Prostate,17042,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Prostate,17043,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Prostate,17044,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,2
+ON,Prostate,17045,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,1
+ON,Prostate,17046,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Prostate,17047,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Prostate,17048,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Prostate,17049,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Prostate,17050,True,True,True,True,True,22.0,6.0462688259443874e-06,0.0,0,0,41,0,7
+ON,Prostate,17051,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Prostate,17052,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Prostate,17053,False,True,True,True,True,12.0,5.811607775991252e-07,0.0,0,0,41,0,19
+ON,Prostate,17054,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Prostate,17055,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Prostate,17056,True,True,True,True,True,27.0,4.892128620832941e-06,0.0,0,0,41,0,13
+ON,Prostate,17057,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Prostate,17058,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Prostate,17059,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Prostate,17060,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Prostate,17061,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Prostate,17062,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Prostate,17063,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Prostate,17064,True,True,True,True,True,34.0,6.126873893235994e-06,0.0,0,0,41,0,12
+ON,Prostate,17065,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,3
+ON,Prostate,17066,True,True,True,True,True,112.0,1.101559270554258e-05,0.0,0,0,41,0,35
+ON,Prostate,17067,False,True,True,True,True,4.0,1.709091237142787e-08,0.0,0,0,41,0,27
+ON,Prostate,17068,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,1
+ON,Prostate,17069,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Prostate,17070,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Prostate,17071,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Prostate,17072,True,True,True,True,True,39.0,1.0323910216688333e-05,0.0,0,0,41,0,53
+ON,Prostate,17073,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,1
+ON,Prostate,17074,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Prostate,17075,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,3
+ON,Prostate,17076,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,3
+ON,Prostate,17077,False,True,True,True,True,5.0,1.450056907460697e-07,0.0,0,0,41,0,6
+ON,Prostate,17078,True,True,True,True,True,51.0,6.203167293648009e-06,0.0,0,0,41,0,21
+ON,Prostate,17079,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Prostate,17080,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,4
+ON,Prostate,17081,True,True,True,True,True,16.0,5.957438504793795e-06,0.0,0,0,41,0,4
+ON,Prostate,17082,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,1
+ON,Prostate,17083,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Prostate,17084,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,5
+ON,Prostate,17085,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,1
+ON,Prostate,17086,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Prostate,17087,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,1
+ON,Prostate,17088,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,9
+ON,Prostate,17089,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Prostate,17090,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Prostate,17091,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Prostate,17092,True,True,True,True,True,202.0,1.1027579749412617e-05,0.0,0,0,41,0,65
+ON,Prostate,17093,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Prostate,17094,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Prostate,17095,True,True,True,True,True,28.0,9.721117652636937e-06,0.0,0,0,41,0,16
+ON,Prostate,17096,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Prostate,17097,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Prostate,17098,False,True,True,True,True,1.0,4.97323236409787e-10,0.0,0,0,41,0,6
+ON,Prostate,17099,True,True,True,True,True,50.0,1.0592437283187556e-05,0.0,0,0,41,0,32
+ON,ER+ Breast,42000,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,1
+ON,ER+ Breast,42001,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,ER+ Breast,42002,False,True,True,True,True,23.0,6.1888914183557675e-06,0.0,0,0,41,0,5
+ON,ER+ Breast,42003,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,2
+ON,ER+ Breast,42004,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,ER+ Breast,42005,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,ER+ Breast,42006,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,ER+ Breast,42007,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,2
+ON,ER+ Breast,42008,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,ER+ Breast,42009,True,True,True,True,True,55.0,8.543920623203579e-06,0.0,0,0,41,0,20
+ON,ER+ Breast,42010,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,ER+ Breast,42011,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,ER+ Breast,42012,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,ER+ Breast,42013,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,ER+ Breast,42014,False,True,True,True,True,71.0,1.088014472521303e-05,0.0,0,0,41,0,18
+ON,ER+ Breast,42015,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,ER+ Breast,42016,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,ER+ Breast,42017,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,ER+ Breast,42018,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,1
+ON,ER+ Breast,42019,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,ER+ Breast,42020,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,1
+ON,ER+ Breast,42021,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,ER+ Breast,42022,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,ER+ Breast,42023,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,ER+ Breast,42024,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,ER+ Breast,42025,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,1
+ON,ER+ Breast,42026,True,True,True,True,True,47.0,7.55017773789116e-06,0.0,0,0,41,0,32
+ON,ER+ Breast,42027,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,1
+ON,ER+ Breast,42028,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,1
+ON,ER+ Breast,42029,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,ER+ Breast,42030,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,1
+ON,ER+ Breast,42031,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,ER+ Breast,42032,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,ER+ Breast,42033,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,ER+ Breast,42034,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,3
+ON,ER+ Breast,42035,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,3
+ON,ER+ Breast,42036,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,2
+ON,ER+ Breast,42037,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,ER+ Breast,42038,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,ER+ Breast,42039,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,ER+ Breast,42040,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,ER+ Breast,42041,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,ER+ Breast,42042,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,1
+ON,ER+ Breast,42043,True,True,True,True,True,30.0,6.375732463843504e-06,0.0,0,0,41,0,25
+ON,ER+ Breast,42044,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,2
+ON,ER+ Breast,42045,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,ER+ Breast,42046,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,ER+ Breast,42047,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,ER+ Breast,42048,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,ER+ Breast,42049,False,True,True,True,True,3.0,5.786269649695776e-09,0.0,0,0,41,0,4
+ON,ER+ Breast,42050,False,True,True,True,True,8.0,3.233486272024423e-09,0.0,0,0,41,0,3
+ON,ER+ Breast,42051,False,True,True,True,True,34.0,4.363003020321558e-06,0.0,0,0,41,0,10
+ON,ER+ Breast,42052,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,ER+ Breast,42053,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,ER+ Breast,42054,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,4
+ON,ER+ Breast,42055,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,ER+ Breast,42056,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,ER+ Breast,42057,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,2
+ON,ER+ Breast,42058,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,ER+ Breast,42059,False,True,True,True,True,31.0,6.442037423523912e-06,0.0,0,0,41,0,9
+ON,ER+ Breast,42060,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,ER+ Breast,42061,True,True,True,True,True,25.0,6.491731018028299e-06,0.0,0,0,41,0,13
+ON,ER+ Breast,42062,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,15
+ON,ER+ Breast,42063,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,ER+ Breast,42064,False,True,True,True,True,34.0,6.116156946149682e-06,0.0,0,0,41,0,17
+ON,ER+ Breast,42065,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,ER+ Breast,42066,True,True,True,True,True,64.0,1.037551290026391e-05,0.0,0,0,41,0,24
+ON,ER+ Breast,42067,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,15
+ON,ER+ Breast,42068,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,ER+ Breast,42069,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,3
+ON,ER+ Breast,42070,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,2
+ON,ER+ Breast,42071,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,ER+ Breast,42072,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,ER+ Breast,42073,True,True,True,True,True,4.0,1.0186977607862871e-07,0.0,0,0,41,0,26
+ON,ER+ Breast,42074,True,True,True,True,True,3.0,2.7591083763579253e-08,0.0,0,0,41,0,6
+ON,ER+ Breast,42075,False,True,True,True,True,28.0,3.363474818269561e-07,0.0,0,0,41,0,3
+ON,ER+ Breast,42076,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,ER+ Breast,42077,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,ER+ Breast,42078,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,ER+ Breast,42079,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,ER+ Breast,42080,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,4
+ON,ER+ Breast,42081,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,ER+ Breast,42082,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,6
+ON,ER+ Breast,42083,True,True,True,True,True,54.0,6.325685292811941e-06,0.0,0,0,41,0,12
+ON,ER+ Breast,42084,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,ER+ Breast,42085,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,ER+ Breast,42086,True,True,True,True,True,41.0,6.129330311951128e-06,0.0,0,0,41,0,16
+ON,ER+ Breast,42087,True,True,True,True,True,41.0,6.129330311951128e-06,0.0,0,0,41,0,4
+ON,ER+ Breast,42088,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,ER+ Breast,42089,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,ER+ Breast,42090,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,1
+ON,ER+ Breast,42091,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,ER+ Breast,42092,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,18
+ON,ER+ Breast,42093,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,ER+ Breast,42094,True,True,True,True,True,13.0,4.97613436033457e-07,0.0,0,0,41,0,5
+ON,ER+ Breast,42095,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,ER+ Breast,42096,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,ER+ Breast,42097,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,3
+ON,ER+ Breast,42098,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,ER+ Breast,42099,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,13
+ON,Lung,99000,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Lung,99001,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,8
+ON,Lung,99002,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Lung,99003,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Lung,99004,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Lung,99005,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Lung,99006,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Lung,99007,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Lung,99008,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Lung,99009,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Lung,99010,False,True,True,True,True,8.0,9.867816992262034e-09,0.0,0,0,41,0,5
+ON,Lung,99011,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Lung,99012,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,1
+ON,Lung,99013,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Lung,99014,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Lung,99015,True,True,True,True,True,32.0,6.125125491232994e-06,0.0,0,0,41,0,37
+ON,Lung,99016,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Lung,99017,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Lung,99018,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Lung,99019,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Lung,99020,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Lung,99021,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,2
+ON,Lung,99022,True,True,True,True,True,8.0,2.208099828166706e-06,0.0,0,0,41,0,25
+ON,Lung,99023,False,True,True,True,True,1.0,1.2259964326927118e-06,0.0,0,0,41,0,6
+ON,Lung,99024,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,4
+ON,Lung,99025,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Lung,99026,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Lung,99027,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,9
+ON,Lung,99028,True,True,True,True,True,31.0,5.032432704033612e-06,0.0,0,0,41,0,23
+ON,Lung,99029,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Lung,99030,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Lung,99031,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Lung,99032,False,True,True,True,True,1.0,2.5711008708143857e-07,0.0,0,0,41,0,1
+ON,Lung,99033,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Lung,99034,False,True,True,True,True,12.0,3.677958241962119e-06,0.0,0,0,41,0,2
+ON,Lung,99035,True,True,True,True,True,24.0,1.717288442792303e-07,0.0,0,0,41,0,14
+ON,Lung,99036,False,True,True,True,True,5.0,3.6368099399566663e-06,0.0,0,0,41,0,11
+ON,Lung,99037,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,4
+ON,Lung,99038,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Lung,99039,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,1
+ON,Lung,99040,True,True,True,True,True,36.0,3.2543949233846254e-06,0.0,0,0,41,0,23
+ON,Lung,99041,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Lung,99042,True,True,True,True,True,67.0,1.0674574449614396e-05,0.0,0,0,41,0,33
+ON,Lung,99043,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Lung,99044,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,6
+ON,Lung,99045,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Lung,99046,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,3
+ON,Lung,99047,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Lung,99048,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Lung,99049,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,8
+ON,Lung,99050,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Lung,99051,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Lung,99052,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Lung,99053,True,True,True,True,True,53.0,1.0596358362576535e-05,0.0,0,0,41,0,44
+ON,Lung,99054,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Lung,99055,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,3
+ON,Lung,99056,True,True,True,True,True,4.0,6.071911816515249e-07,0.0,0,0,41,0,5
+ON,Lung,99057,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Lung,99058,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,2
+ON,Lung,99059,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,1
+ON,Lung,99060,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Lung,99061,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,1
+ON,Lung,99062,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Lung,99063,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Lung,99064,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Lung,99065,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Lung,99066,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Lung,99067,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,1
+ON,Lung,99068,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Lung,99069,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Lung,99070,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Lung,99071,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,2
+ON,Lung,99072,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Lung,99073,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Lung,99074,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Lung,99075,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Lung,99076,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,1
+ON,Lung,99077,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,9
+ON,Lung,99078,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Lung,99079,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Lung,99080,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Lung,99081,True,True,True,True,True,40.0,6.819194396421133e-06,0.0,0,0,41,0,20
+ON,Lung,99082,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Lung,99083,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Lung,99084,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Lung,99085,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Lung,99086,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,1
+ON,Lung,99087,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Lung,99088,True,True,True,True,True,30.0,5.816139590265675e-06,0.0,0,0,41,0,27
+ON,Lung,99089,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,3
+ON,Lung,99090,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Lung,99091,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,2
+ON,Lung,99092,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,1
+ON,Lung,99093,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Lung,99094,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Lung,99095,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,5
+ON,Lung,99096,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,6
+ON,Lung,99097,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Lung,99098,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Lung,99099,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Melanoma,123000,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Melanoma,123001,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Melanoma,123002,False,True,True,True,True,16.0,5.957438504793795e-06,0.0,0,0,41,0,4
+ON,Melanoma,123003,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Melanoma,123004,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Melanoma,123005,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,1
+ON,Melanoma,123006,True,True,True,True,True,103.0,1.1026014582123257e-05,0.0,0,0,41,0,15
+ON,Melanoma,123007,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Melanoma,123008,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Melanoma,123009,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Melanoma,123010,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Melanoma,123011,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Melanoma,123012,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,3
+ON,Melanoma,123013,False,True,True,True,True,13.0,5.792982830124173e-06,0.0,0,0,41,0,6
+ON,Melanoma,123014,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Melanoma,123015,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Melanoma,123016,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Melanoma,123017,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,2
+ON,Melanoma,123018,False,True,True,True,True,2.0,2.1371782095559337e-08,0.0,0,0,41,0,2
+ON,Melanoma,123019,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Melanoma,123020,True,True,True,True,True,10.0,5.471780340535077e-06,0.0,0,0,41,0,4
+ON,Melanoma,123021,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Melanoma,123022,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,3
+ON,Melanoma,123023,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Melanoma,123024,True,True,True,True,True,69.0,1.0941753763970825e-05,0.0,0,0,41,0,16
+ON,Melanoma,123025,True,True,True,True,True,21.0,3.2667300996865715e-07,0.0,0,0,41,0,14
+ON,Melanoma,123026,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,4
+ON,Melanoma,123027,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,3
+ON,Melanoma,123028,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Melanoma,123029,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Melanoma,123030,True,True,True,True,True,48.0,9.162752702962758e-06,0.0,0,0,41,0,30
+ON,Melanoma,123031,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,1
+ON,Melanoma,123032,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Melanoma,123033,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,3
+ON,Melanoma,123034,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,1
+ON,Melanoma,123035,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Melanoma,123036,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Melanoma,123037,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Melanoma,123038,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Melanoma,123039,True,True,True,True,True,15.0,7.93804256351274e-07,0.0,0,0,41,0,6
+ON,Melanoma,123040,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Melanoma,123041,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Melanoma,123042,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Melanoma,123043,False,True,True,True,True,23.0,6.087715156089702e-06,0.0,0,0,41,0,5
+ON,Melanoma,123044,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,7
+ON,Melanoma,123045,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,2
+ON,Melanoma,123046,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Melanoma,123047,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Melanoma,123048,True,True,True,True,True,30.0,5.686406540427381e-06,0.0,0,0,41,0,21
+ON,Melanoma,123049,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,1
+ON,Melanoma,123050,True,True,True,True,True,33.0,7.23339248123892e-06,0.0,0,0,41,0,28
+ON,Melanoma,123051,False,True,True,True,True,13.0,3.8058730203367606e-06,0.0,0,0,41,0,15
+ON,Melanoma,123052,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Melanoma,123053,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,1
+ON,Melanoma,123054,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Melanoma,123055,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,2
+ON,Melanoma,123056,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Melanoma,123057,True,True,True,True,True,23.0,5.864587517510182e-06,0.0,0,0,41,0,2
+ON,Melanoma,123058,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,6
+ON,Melanoma,123059,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,2
+ON,Melanoma,123060,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Melanoma,123061,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,2
+ON,Melanoma,123062,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Melanoma,123063,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Melanoma,123064,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Melanoma,123065,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Melanoma,123066,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Melanoma,123067,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Melanoma,123068,False,True,True,True,True,7.0,6.502086199908388e-07,0.0,0,0,41,0,11
+ON,Melanoma,123069,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Melanoma,123070,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Melanoma,123071,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,8
+ON,Melanoma,123072,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,1
+ON,Melanoma,123073,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Melanoma,123074,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Melanoma,123075,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Melanoma,123076,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Melanoma,123077,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Melanoma,123078,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Melanoma,123079,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Melanoma,123080,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Melanoma,123081,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Melanoma,123082,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Melanoma,123083,True,True,True,True,True,29.0,3.4603471779993143e-06,0.0,0,0,41,0,24
+ON,Melanoma,123084,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Melanoma,123085,False,True,True,True,True,36.0,1.0033295410701716e-05,0.0,0,0,41,0,12
+ON,Melanoma,123086,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Melanoma,123087,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Melanoma,123088,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Melanoma,123089,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Melanoma,123090,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Melanoma,123091,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Melanoma,123092,True,True,True,True,True,21.0,5.3211634880396035e-06,0.0,0,0,41,0,7
+ON,Melanoma,123093,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Melanoma,123094,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,5
+ON,Melanoma,123095,True,True,True,True,True,13.0,3.3343196073571613e-06,0.0,0,0,41,0,22
+ON,Melanoma,123096,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Melanoma,123097,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Melanoma,123098,True,True,True,True,True,65.0,1.096508448231721e-05,0.0,0,0,41,0,11
+ON,Melanoma,123099,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Colorectal,77000,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Colorectal,77001,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Colorectal,77002,False,True,True,True,True,8.0,7.123711082907883e-09,0.0,0,0,41,0,15
+ON,Colorectal,77003,True,True,True,True,True,60.0,1.086345240939258e-05,0.0,0,0,41,0,21
+ON,Colorectal,77004,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Colorectal,77005,True,True,True,True,True,25.0,4.820473481184072e-06,0.0,0,0,41,0,9
+ON,Colorectal,77006,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Colorectal,77007,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Colorectal,77008,True,True,True,True,True,46.0,9.577987868896877e-06,0.0,0,0,41,0,20
+ON,Colorectal,77009,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Colorectal,77010,True,True,True,True,True,8.0,5.101541815137802e-06,0.0,0,0,41,0,12
+ON,Colorectal,77011,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,2
+ON,Colorectal,77012,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Colorectal,77013,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Colorectal,77014,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Colorectal,77015,True,True,True,True,True,7.0,1.5874233886495089e-06,0.0,0,0,41,0,26
+ON,Colorectal,77016,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,2
+ON,Colorectal,77017,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,6
+ON,Colorectal,77018,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,1
+ON,Colorectal,77019,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Colorectal,77020,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Colorectal,77021,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Colorectal,77022,False,True,True,True,True,14.0,1.491978913973214e-06,0.0,0,0,41,0,3
+ON,Colorectal,77023,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,4
+ON,Colorectal,77024,True,True,True,True,True,24.0,1.3738307542338424e-07,0.0,0,0,41,0,15
+ON,Colorectal,77025,True,True,True,True,True,85.0,1.0521618288410894e-05,0.0,0,0,41,0,29
+ON,Colorectal,77026,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Colorectal,77027,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,8
+ON,Colorectal,77028,True,True,True,True,True,41.0,6.129330311951128e-06,0.0,0,0,41,0,8
+ON,Colorectal,77029,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,8
+ON,Colorectal,77030,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Colorectal,77031,False,True,True,True,True,3.0,1.896044838812312e-09,0.0,0,0,41,0,18
+ON,Colorectal,77032,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Colorectal,77033,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Colorectal,77034,True,True,True,True,True,1.0,4.97323236409787e-10,0.0,0,0,41,0,2
+ON,Colorectal,77035,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Colorectal,77036,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,2
+ON,Colorectal,77037,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Colorectal,77038,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Colorectal,77039,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,1
+ON,Colorectal,77040,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Colorectal,77041,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,3
+ON,Colorectal,77042,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,8
+ON,Colorectal,77043,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Colorectal,77044,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Colorectal,77045,False,True,True,True,True,4.0,3.6191414693088826e-06,0.0,0,0,41,0,5
+ON,Colorectal,77046,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Colorectal,77047,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Colorectal,77048,True,True,True,True,True,103.0,1.1021142429239669e-05,0.0,0,0,41,0,39
+ON,Colorectal,77049,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Colorectal,77050,True,True,True,True,True,76.0,6.618026996965361e-06,0.0,0,0,41,0,25
+ON,Colorectal,77051,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Colorectal,77052,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,11
+ON,Colorectal,77053,True,True,True,True,True,41.0,2.9381877161523545e-06,0.0,0,0,41,0,28
+ON,Colorectal,77054,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Colorectal,77055,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Colorectal,77056,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,15
+ON,Colorectal,77057,False,True,True,True,True,1.0,1.2141680576410815e-09,0.0,0,0,41,0,4
+ON,Colorectal,77058,True,True,True,True,True,41.0,8.228904377507532e-06,0.0,0,0,41,0,14
+ON,Colorectal,77059,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,2
+ON,Colorectal,77060,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,1
+ON,Colorectal,77061,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Colorectal,77062,True,True,True,True,True,23.0,9.060678091382012e-06,0.0,0,0,41,0,25
+ON,Colorectal,77063,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Colorectal,77064,True,True,True,True,True,60.0,7.103513108547629e-06,0.0,0,0,41,0,24
+ON,Colorectal,77065,True,True,True,True,True,13.0,1.3440718615228534e-06,0.0,0,0,41,0,22
+ON,Colorectal,77066,True,True,True,True,True,56.0,1.0613868845217672e-05,0.0,0,0,41,0,28
+ON,Colorectal,77067,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Colorectal,77068,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,6
+ON,Colorectal,77069,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Colorectal,77070,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,6
+ON,Colorectal,77071,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Colorectal,77072,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Colorectal,77073,True,True,True,True,True,41.0,6.187882754382821e-06,0.0,0,0,41,0,16
+ON,Colorectal,77074,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Colorectal,77075,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,3
+ON,Colorectal,77076,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Colorectal,77077,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Colorectal,77078,False,True,True,True,True,27.0,4.163287555841574e-07,0.0,0,0,41,0,1
+ON,Colorectal,77079,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Colorectal,77080,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Colorectal,77081,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Colorectal,77082,True,True,True,True,True,56.0,6.582998074063651e-06,0.0,0,0,41,0,15
+ON,Colorectal,77083,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,9
+ON,Colorectal,77084,True,True,True,True,True,9.0,1.8673155102787603e-07,0.0,0,0,41,0,9
+ON,Colorectal,77085,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Colorectal,77086,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,3
+ON,Colorectal,77087,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Colorectal,77088,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Colorectal,77089,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Colorectal,77090,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Colorectal,77091,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Colorectal,77092,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Colorectal,77093,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Colorectal,77094,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Colorectal,77095,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,3
+ON,Colorectal,77096,False,True,True,True,True,24.0,6.101034141154228e-06,0.0,0,0,41,0,8
+ON,Colorectal,77097,False,True,True,True,True,20.0,6.059308280872419e-06,0.0,0,0,41,0,5
+ON,Colorectal,77098,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0
+ON,Colorectal,77099,False,True,True,True,True,0.0,0.0,0.0,0,0,41,0,0

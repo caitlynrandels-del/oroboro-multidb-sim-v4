@@ -1,0 +1,7 @@
+SPONGE TOGGLE LIVE 2026-11-26 06:35:08 PM PT
+Identity: layers={'sponge': False} vs old sponge-OFF: 0 mismatches / 100 same-seed runs (per-cell signature)
+Identity: layers={'sponge': True} vs old sponge-ON (P['sponge']=DEFAULT_BIO): 0 mismatches / 100
+Identity: layers={'sponge': True, 'immune': True} vs old-style equivalent: 0 mismatches / 100
+Sanity: sponge ON differs from OFF in 38 / 100 runs (the switch is active)
+Interface: P['layers'] = {'sponge': bool|dict, 'materials': bool|dict, 'physics':..., 'heat':..., 'immune':..., 'niche':..., 'ecm':..., 'reseed':...} (layers.normalize; applied in mdb.views and oro_cascade.run)
+Scope: used by all experiments launched from now on (harness_v4 OFF/ON parameter sets are built with layers={'sponge': False/True}); processes already running keep their loaded code, and their outputs are unaffected (identity above).

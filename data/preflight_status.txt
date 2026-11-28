@@ -1,0 +1,44 @@
+PREFLIGHT PASS 2026-11-26 05:48:22 PM PT
+PASS  dataset: MSK-MET clinical_sample (Zenodo 5801902) -- 25779 data lines (incl. any comment header lines)
+PASS  dataset: MSK-MET clinical_patient -- 25779 data lines (incl. any comment header lines)
+PASS  dataset: MSK-MET timeline_diagnosis -- 125873 data lines (incl. any comment header lines)
+PASS  dataset: metsDB bulk samples -- 1786 data lines (incl. any comment header lines)
+PASS  dataset: metsDB scRNA samples -- 296 data lines (incl. any comment header lines)
+PASS  dataset: metsDB spatial samples -- 45 data lines (incl. any comment header lines)
+PASS  dataset: TCGA (cBioPortal API pulls) -- 25 files
+PASS  dataset: MetMap 500 supplement (PMC8439149) -- 25 xlsx files
+PASS  targets: mskmet_per_type_summary.csv -- 5 rows (rebuilt from raw this run)
+PASS  targets: mskmet_first_site_timeline.csv -- 25 rows (rebuilt from raw this run)
+PASS  targets: mskmet_site_cooccurrence.csv -- 30 rows (rebuilt from raw this run)
+PASS  targets: metmap500_lineage_organ_summary.csv -- 48 rows (rebuilt from raw this run)
+PASS  targets: metsdb_metastatic_sample_sites.csv -- 52 rows (rebuilt from raw this run)
+PASS  targets: tcga_mstage_nte.csv -- 6 rows (rebuilt from raw this run)
+PASS  targets: seer_stage_distribution.csv -- 5 rows (rebuilt from raw this run)
+PASS  targets: targets.json prior verified targets -- T_DTC=0.306, T_CIRC_LOSS=0.179, T_EVER_DORM=0.361
+PASS  sponge: same-seed determinism (OFF and ON each run twice) -- 0 mismatches / 200
+PASS  sponge: biological sponge disabled == absent (OFF identity) -- 0 mismatches / 100
+PASS  sponge: biological sponge ON is active (changes some runs) -- 65 / 100 runs differ from OFF
+PASS  sponge: bookkeeping sponge: conservation + Levy match -- 0 failures / 100
+PASS  observers: background processors + bookkeeping sponge attached: identical per-cell signature -- 0 mismatches / 100
+PASS  reconciliation: whole vs 4-part delta reconciliation, sponge OFF -- 0 inconsistent / 100
+PASS  reconciliation: whole vs 4-part delta reconciliation, sponge ON -- 0 inconsistent / 100
+PASS  sponge: fill-gradient trace + capacity/HardCap fields present -- peak fill 0.8486|0.0000|0.0996|0.0996|0.2572, cap stretch 1.737911713182149
+PASS  layer: materials toggle (sponge OFF): disabled==absent; enabled neutral (expected); whole-vs-parts OK -- changed 0/50 (16x shed), disabled-vs-absent mismatches 0, reconciliation failures 0
+PASS  layer: materials toggle (sponge ON): disabled==absent; enabled changes runs; whole-vs-parts OK -- changed 50/50 (16x shed), disabled-vs-absent mismatches 0, reconciliation failures 0
+PASS  layer: physics toggle (sponge OFF): disabled==absent; enabled neutral (expected); whole-vs-parts OK -- changed 0/50 (16x shed), disabled-vs-absent mismatches 0, reconciliation failures 0
+PASS  layer: physics toggle (sponge ON): disabled==absent; enabled changes runs; whole-vs-parts OK -- changed 50/50 (16x shed), disabled-vs-absent mismatches 0, reconciliation failures 0
+PASS  layer: heat toggle (sponge OFF): disabled==absent; enabled neutral (expected); whole-vs-parts OK -- changed 0/50 (16x shed), disabled-vs-absent mismatches 0, reconciliation failures 0
+PASS  layer: heat toggle (sponge ON): disabled==absent; enabled neutral (expected); whole-vs-parts OK -- changed 0/50 (16x shed), disabled-vs-absent mismatches 0, reconciliation failures 0
+PASS  layer: immune toggle (sponge OFF): disabled==absent; enabled changes runs; whole-vs-parts OK -- changed 47/50 (16x shed), disabled-vs-absent mismatches 0, reconciliation failures 0
+PASS  layer: immune toggle (sponge ON): disabled==absent; enabled changes runs; whole-vs-parts OK -- changed 44/50 (16x shed), disabled-vs-absent mismatches 0, reconciliation failures 0
+PASS  layer: niche toggle (sponge OFF): disabled==absent; enabled changes runs; whole-vs-parts OK -- changed 50/50 (16x shed), disabled-vs-absent mismatches 0, reconciliation failures 0
+PASS  layer: niche toggle (sponge ON): disabled==absent; enabled changes runs; whole-vs-parts OK -- changed 50/50 (16x shed), disabled-vs-absent mismatches 0, reconciliation failures 0
+PASS  layer: ecm toggle (sponge OFF): disabled==absent; enabled changes runs; whole-vs-parts OK -- changed 45/50 (16x shed), disabled-vs-absent mismatches 0, reconciliation failures 0
+PASS  layer: ecm toggle (sponge ON): disabled==absent; enabled changes runs; whole-vs-parts OK -- changed 47/50 (16x shed), disabled-vs-absent mismatches 0, reconciliation failures 0
+PASS  layer: reseed toggle (sponge OFF): disabled==absent; enabled changes runs; whole-vs-parts OK -- changed 47/50 (16x shed), disabled-vs-absent mismatches 0, reconciliation failures 0
+PASS  layer: reseed toggle (sponge ON): disabled==absent; enabled changes runs; whole-vs-parts OK -- changed 40/50 (16x shed), disabled-vs-absent mismatches 0, reconciliation failures 0
+PASS  update sequence: active inside calibration iterates (preflight_tiny: initial set, iterate update, best-iterate selection, final write) -- exit 0; iterate records 1 (verified 1), initial 1, best-select 1, final-write 1; test log entry: 2026-11-26T17:48:19-08:00 'calibrate preflight_tiny iterate 0 -> 1'
+PASS  update sequence: six steps: staged quick fix, UPDATE ALL, hash-verified undo, PT timestamp, identical re-apply, torch->autocorrect -- clamp/type-fix corrections=2; NaN update rejected (committed=False)
+PASS  update sequence: sweep parameter sets pass through the sequence (harness.register); lever overrides torched -- 2 register records, all verified
+PASS  stop rule: adaptive batches stop on CI half-width (test target 0.06) or cap -- precision test: seeds/type [60, 60], max hw [0.0554, 0.0552]; cap test (cap 40): reason cap, seeds 40
+PASS  stop rule: configured for main runs: target half-width 0.01 on pooled P(overt), P(reservoir), P(eliminated) -- batch 200/type, min 400/type, caps (seeds/type) {'00_baseline': 6000, '08_layer_ablation': 2400, '03_timing': 2400, '04_pairs': 2400, '07_saturation': 2400}

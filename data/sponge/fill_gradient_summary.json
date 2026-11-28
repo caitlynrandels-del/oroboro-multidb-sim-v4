@@ -1,0 +1,272 @@
+{
+ "calibrated|Prostate": {
+  "runs": 300,
+  "peak_mean_fill": {
+   "circulation": 0.10073850000000002,
+   "bone": 0.0012691633333333334,
+   "lung": 0.0003320066666666667,
+   "liver": 0.0006519700000000001,
+   "lymph": 0.00094835
+  },
+  "frac_runs_hitting_hardcap": {
+   "circulation": 0.0,
+   "bone": 0.0,
+   "lung": 0.0,
+   "liver": 0.0,
+   "lymph": 0.0
+  },
+  "mean_cap_stretch": 1.1180142933628834
+ },
+ "calibrated|ER+ Breast": {
+  "runs": 300,
+  "peak_mean_fill": {
+   "circulation": 0.09575632333333332,
+   "bone": 0.00340211,
+   "lung": 0.0015592199999999998,
+   "liver": 0.0030970333333333335,
+   "brain": 0.0019132966666666666
+  },
+  "frac_runs_hitting_hardcap": {
+   "circulation": 0.0,
+   "bone": 0.0,
+   "lung": 0.0,
+   "liver": 0.0,
+   "brain": 0.0
+  },
+  "mean_cap_stretch": 1.1117494714401444
+ },
+ "calibrated|Lung": {
+  "runs": 300,
+  "peak_mean_fill": {
+   "circulation": 0.09193432333333335,
+   "lung": 0.009478190000000001,
+   "bone": 0.010069936666666666,
+   "liver": 0.006375006666666666,
+   "brain": 0.010830563333333331
+  },
+  "frac_runs_hitting_hardcap": {
+   "circulation": 0.0,
+   "lung": 0.0,
+   "bone": 0.0,
+   "liver": 0.0,
+   "brain": 0.0
+  },
+  "mean_cap_stretch": 1.1071367853852234
+ },
+ "calibrated|Melanoma": {
+  "runs": 300,
+  "peak_mean_fill": {
+   "circulation": 0.08490350333333332,
+   "lung": 0.003454113333333333,
+   "skin": 0.0018704033333333332,
+   "liver": 0.00458664,
+   "brain": 0.0028490033333333333
+  },
+  "frac_runs_hitting_hardcap": {
+   "circulation": 0.0,
+   "lung": 0.0,
+   "skin": 0.0,
+   "liver": 0.0,
+   "brain": 0.0
+  },
+  "mean_cap_stretch": 1.105887231049515
+ },
+ "calibrated|Colorectal": {
+  "runs": 300,
+  "peak_mean_fill": {
+   "circulation": 0.10100113000000001,
+   "liver": 0.009541396666666667,
+   "lung": 0.008565203333333332,
+   "bone": 0.004698096666666667,
+   "peritoneum": 0.006335080000000001
+  },
+  "frac_runs_hitting_hardcap": {
+   "circulation": 0.0,
+   "liver": 0.0,
+   "lung": 0.0,
+   "bone": 0.0,
+   "peritoneum": 0.0
+  },
+  "mean_cap_stretch": 1.1209437804997144
+ },
+ "shed_x16|Prostate": {
+  "runs": 300,
+  "peak_mean_fill": {
+   "circulation": 0.35730378999999995,
+   "bone": 0.0037626099999999996,
+   "lung": 0.0012274766666666667,
+   "liver": 0.00095663,
+   "lymph": 0.0015632166666666668
+  },
+  "frac_runs_hitting_hardcap": {
+   "circulation": 0.01,
+   "bone": 0.0,
+   "lung": 0.0,
+   "liver": 0.0,
+   "lymph": 0.0
+  },
+  "mean_cap_stretch": 1.3607364763257157
+ },
+ "shed_x16|ER+ Breast": {
+  "runs": 300,
+  "peak_mean_fill": {
+   "circulation": 0.3490645133333334,
+   "bone": 0.0114756,
+   "lung": 0.004971396666666666,
+   "liver": 0.010178926666666664,
+   "brain": 0.0031376533333333334
+  },
+  "frac_runs_hitting_hardcap": {
+   "circulation": 0.02,
+   "bone": 0.0,
+   "lung": 0.0,
+   "liver": 0.0,
+   "brain": 0.0
+  },
+  "mean_cap_stretch": 1.3570561666400964
+ },
+ "shed_x16|Lung": {
+  "runs": 300,
+  "peak_mean_fill": {
+   "circulation": 0.33710647000000016,
+   "lung": 0.044392623333333346,
+   "bone": 0.04522045333333333,
+   "liver": 0.029350559999999987,
+   "brain": 0.03714874666666668
+  },
+  "frac_runs_hitting_hardcap": {
+   "circulation": 0.023333333333333334,
+   "lung": 0.0,
+   "bone": 0.0,
+   "liver": 0.0,
+   "brain": 0.0
+  },
+  "mean_cap_stretch": 1.34744163113472
+ },
+ "shed_x16|Melanoma": {
+  "runs": 300,
+  "peak_mean_fill": {
+   "circulation": 0.36794653000000005,
+   "lung": 0.022950886666666667,
+   "skin": 0.013862256666666666,
+   "liver": 0.013662730000000001,
+   "brain": 0.014101976666666667
+  },
+  "frac_runs_hitting_hardcap": {
+   "circulation": 0.0,
+   "lung": 0.0,
+   "skin": 0.0,
+   "liver": 0.0,
+   "brain": 0.0
+  },
+  "mean_cap_stretch": 1.3859546628249233
+ },
+ "shed_x16|Colorectal": {
+  "runs": 300,
+  "peak_mean_fill": {
+   "circulation": 0.3591055000000001,
+   "liver": 0.03465209333333335,
+   "lung": 0.03079713,
+   "bone": 0.013076406666666667,
+   "peritoneum": 0.02733460999999999
+  },
+  "frac_runs_hitting_hardcap": {
+   "circulation": 0.023333333333333334,
+   "liver": 0.0,
+   "lung": 0.0,
+   "bone": 0.0,
+   "peritoneum": 0.0
+  },
+  "mean_cap_stretch": 1.3594793079424952
+ },
+ "shed_x16_cap14|Prostate": {
+  "runs": 300,
+  "peak_mean_fill": {
+   "circulation": 0.5105765600000002,
+   "bone": 0.007355993333333332,
+   "lung": 0.0033041466666666667,
+   "liver": 0.00188324,
+   "lymph": 0.005004246666666667
+  },
+  "frac_runs_hitting_hardcap": {
+   "circulation": 0.19666666666666666,
+   "bone": 0.0,
+   "lung": 0.0,
+   "liver": 0.0,
+   "lymph": 0.0
+  },
+  "mean_cap_stretch": 1.448461551345878
+ },
+ "shed_x16_cap14|ER+ Breast": {
+  "runs": 300,
+  "peak_mean_fill": {
+   "circulation": 0.5014405033333331,
+   "bone": 0.024726976666666668,
+   "lung": 0.013681069999999998,
+   "liver": 0.026541230000000002,
+   "brain": 0.009275353333333335
+  },
+  "frac_runs_hitting_hardcap": {
+   "circulation": 0.16666666666666666,
+   "bone": 0.0,
+   "lung": 0.0,
+   "liver": 0.0,
+   "brain": 0.0
+  },
+  "mean_cap_stretch": 1.451377895757471
+ },
+ "shed_x16_cap14|Lung": {
+  "runs": 300,
+  "peak_mean_fill": {
+   "circulation": 0.4993725033333334,
+   "lung": 0.08402904333333334,
+   "bone": 0.09243070333333338,
+   "liver": 0.058971010000000004,
+   "brain": 0.07713244999999996
+  },
+  "frac_runs_hitting_hardcap": {
+   "circulation": 0.18666666666666668,
+   "lung": 0.0,
+   "bone": 0.0,
+   "liver": 0.0,
+   "brain": 0.0
+  },
+  "mean_cap_stretch": 1.4434075635332217
+ },
+ "shed_x16_cap14|Melanoma": {
+  "runs": 300,
+  "peak_mean_fill": {
+   "circulation": 0.5396961799999996,
+   "lung": 0.05377456666666667,
+   "skin": 0.03508532000000002,
+   "liver": 0.03114424333333333,
+   "brain": 0.03286448333333334
+  },
+  "frac_runs_hitting_hardcap": {
+   "circulation": 0.18333333333333332,
+   "lung": 0.0,
+   "skin": 0.0,
+   "liver": 0.0,
+   "brain": 0.0
+  },
+  "mean_cap_stretch": 1.5124889729341182
+ },
+ "shed_x16_cap14|Colorectal": {
+  "runs": 300,
+  "peak_mean_fill": {
+   "circulation": 0.5392973933333335,
+   "liver": 0.06356095666666668,
+   "lung": 0.06657644666666666,
+   "bone": 0.028522923333333335,
+   "peritoneum": 0.05255254666666666
+  },
+  "frac_runs_hitting_hardcap": {
+   "circulation": 0.19666666666666666,
+   "liver": 0.0,
+   "lung": 0.0,
+   "bone": 0.0,
+   "peritoneum": 0.0
+  },
+  "mean_cap_stretch": 1.454332437546926
+ }
+}

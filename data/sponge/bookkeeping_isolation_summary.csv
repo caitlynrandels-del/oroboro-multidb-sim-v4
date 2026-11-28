@@ -1,0 +1,11 @@
+pset,cancer,runs,consistent,same_with_observers,drift_before_replay,conservation_ok,levy_ok,runs_with_census_delta,mean_census_delta_absorbed,runs_levy_saturated
+OFF,Colorectal,100,100,100,17,100,100,29,12.66,0
+OFF,ER+ Breast,100,100,100,9,100,100,20,9.34,0
+OFF,Lung,100,100,100,11,100,100,16,8.3,0
+OFF,Melanoma,100,100,100,10,100,100,20,7.96,0
+OFF,Prostate,100,100,100,10,100,100,21,13.22,0
+ON,Colorectal,100,100,100,20,100,100,28,9.17,0
+ON,ER+ Breast,100,100,100,11,100,100,19,6.09,0
+ON,Lung,100,100,100,10,100,100,15,3.52,0
+ON,Melanoma,100,100,100,13,100,100,20,5.9,0
+ON,Prostate,100,100,100,12,100,100,21,8.87,0
