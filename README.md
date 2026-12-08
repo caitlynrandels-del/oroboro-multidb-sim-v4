@@ -22,8 +22,3 @@ Related: [metastatic-cascade-analysis](https://github.com/caitlynrandels-del/met
 - `data/raw/` source downloads (e.g. the MetMap supplement zip): third-party files, fetch from the original publishers.
 
 Public data used: MSK-MET, metsDB, TCGA, MetMap 500, SEER and literature anchors (see `SOURCES.md`). Only publicly available data under their terms was used; nothing behind a login.
-
-## Copyright / License
-Copyright (c) 2026 Caitlyn Connor Randels. All rights reserved.
-
-Viewing and interacting with the site at https://ccrandels.com/ is permitted. Copying, modifying, redistributing, or reusing the code, design, data, or concepts (including Oroboro, Orb logic, Unified System, and RMF) without written permission is prohibited.
